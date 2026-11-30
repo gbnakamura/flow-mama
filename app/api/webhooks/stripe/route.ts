@@ -75,6 +75,10 @@ async function fulfilCheckout(session: Stripe.Checkout.Session, eventId: string)
     await fulfilGiftVoucher(session);
     return;
   }
+  if (session.metadata?.restore_connect_event === "restore-connect-2027-01-15") {
+    await fulfilRestoreConnectBooking(session);
+    return;
+  }
   const orderId = session.metadata?.order_id;
   const paymentIntentId = typeof session.payment_intent === "string"
     ? session.payment_intent
@@ -165,6 +169,12 @@ async function recordRefund(charge: Stripe.Charge) {
   if (!paymentIntentId) return;
 
   const supabase = createSupabaseAdmin();
+  const restoreConnectStatus = charge.refunded ? "refunded" : "partially_refunded";
+  const { error: restoreConnectRefundError } = await supabase.from("restore_connect_bookings").update({
+    refunded_pence: charge.amount_refunded,
+    status: restoreConnectStatus,
+  }).eq("stripe_payment_intent_id", paymentIntentId);
+  if (restoreConnectRefundError) throw new Error("Unable to record Restore & Connect refund.");
   const { error: giftRefundError } = await supabase.from("gift_vouchers").update({
     refunded_pence: charge.amount_refunded,
     status: charge.refunded ? "refunded" : "partially_refunded",
@@ -178,6 +188,46 @@ async function recordRefund(charge: Stripe.Charge) {
       updated_at: new Date().toISOString(),
     })
     .eq("stripe_payment_intent_id", paymentIntentId);
+}
+
+async function fulfilRestoreConnectBooking(session: Stripe.Checkout.Session) {
+  const bookingId = session.metadata?.restore_connect_booking_id;
+  if (session.payment_status !== "paid") throw new Error("Restore & Connect payment is not complete.");
+  if (session.currency !== "gbp" || session.amount_total !== 2000) {
+    throw new Error("Restore & Connect payment amount does not match the ticket price.");
+  }
+
+  const details = session.customer_details;
+  const fullName = (details?.individual_name || details?.name || "").trim();
+  const email = (details?.email || session.customer_email || "").trim().toLowerCase();
+  const phone = (details?.phone || "").trim();
+  const paymentIntentId = typeof session.payment_intent === "string"
+    ? session.payment_intent
+    : session.payment_intent?.id;
+  if (!bookingId || !fullName || !email || !phone || !paymentIntentId) {
+    throw new Error("Restore & Connect checkout is missing attendee contact details.");
+  }
+
+  const supabase = createSupabaseAdmin();
+  const { data: booking, error: lookupError } = await supabase.from("restore_connect_bookings")
+    .select("id,status,stripe_checkout_session_id")
+    .eq("id", bookingId)
+    .single();
+  if (lookupError || !booking) throw new Error("Restore & Connect reservation was not found.");
+  if (booking.status !== "checkout_pending") return;
+  if (booking.stripe_checkout_session_id !== session.id) {
+    throw new Error("Restore & Connect checkout does not match its reservation.");
+  }
+
+  const { error } = await supabase.from("restore_connect_bookings").update({
+    full_name: fullName,
+    email,
+    phone,
+    total_pence: session.amount_total,
+    stripe_payment_intent_id: paymentIntentId,
+    status: "paid",
+  }).eq("id", bookingId).eq("status", "checkout_pending");
+  if (error) throw new Error("Unable to save Restore & Connect attendee details.");
 }
 
 async function fulfilGiftVoucher(session: Stripe.Checkout.Session) {

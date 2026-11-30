@@ -10,6 +10,12 @@ This file records meaningful changes to the Flow Mama website and booking system
 - When changes are released to the live website, move the relevant entries into a dated release section.
 - Never include passwords, API keys, webhook secrets, or other private configuration values.
 
+## 2026-11-30 — Restore & Connect interest release
+
+### Added
+
+- Added a Restore & Connect interest form and an admin list for enquiries; ticket payments stay paused while the next date is being confirmed.
+
 ## Unreleased
 
 ### Added
