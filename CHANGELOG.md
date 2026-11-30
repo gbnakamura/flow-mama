@@ -14,6 +14,8 @@ This file records meaningful changes to the Flow Mama website and booking system
 
 ### Added
 
+- Added a Restore & Connect interest form and an admin list for enquiries; ticket payments stay paused while the next date is being confirmed.
+
 - Added a MacBook setup guide, a demo preview launcher and plain-English instructions for editing and publishing the website.
 
 ### Added

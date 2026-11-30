@@ -645,6 +645,38 @@ a { color: inherit; }
 .charity-feature h4 { margin: 0 0 6px; color: var(--ink); font-size: 1rem; }
 .charity-feature p { margin: 0; }
 
+.restore-connect-page .booking-intro h1 { max-width: 760px; }
+.restore-connect-page .booking-intro h1 em { white-space: nowrap; }
+.restore-connect-copy > p:first-child { color: var(--ink); font-size: 1.08rem; }
+.restore-connect-summary { align-self: start; }
+.restore-connect-mark { min-height: 142px; margin: 18px 0; padding: 20px; display: flex; align-items: center; justify-content: center; gap: 14px; border-radius: 18px; background: linear-gradient(135deg, #f8e1da, #fff4e5); color: var(--coral-deep); }
+.restore-connect-mark span { font-family: var(--display); font-size: clamp(1.25rem, 4vw, 1.8rem); font-weight: 800; line-height: 1.05; white-space: nowrap; }
+.restore-connect-contact { display: flex; align-items: center; justify-content: center; gap: 8px; text-decoration: none; }
+.restore-connect-summary .confirmation-note { margin-bottom: 0; }
+.restore-connect-summary .restore-connect-event-date { display: block; color: var(--cream); font-size: 1.05rem; font-weight: 600; line-height: 1.45; text-align: center; }
+.restore-connect-summary .restore-connect-coming-soon { justify-content: center; color: var(--cream); font-size: 1rem; text-align: center; }
+.restore-connect-summary .selected-list li:not(.restore-connect-event-date) { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: center; gap: 0 8px; font-size: 1rem; text-align: center; }
+.restore-connect-summary .selected-list li:not(.restore-connect-event-date) small { font-size: .92rem; text-align: center; }
+.restore-connect-payment-error { margin-top: 12px; }
+.restore-connect-interest { margin-top: 18px; display: grid; gap: 12px; }
+.restore-connect-interest h2 { margin: 0; color: var(--cream); font-family: var(--display); font-size: 1.35rem; }
+.restore-connect-interest > p { margin: 0; color: var(--cream); font-size: .95rem; }
+.restore-connect-interest > label { display: grid; gap: 6px; color: var(--cream); font-size: .92rem; font-weight: 600; }
+.restore-connect-interest > label span { color: #c5c1b8; font-weight: 400; }
+.restore-connect-interest input:not([type="checkbox"]), .restore-connect-interest textarea { width: 100%; min-height: 44px; padding: 10px 12px; border: 1px solid rgba(255,255,255,.22); border-radius: 9px; background: #fffaf2; color: var(--ink); font: inherit; }
+.restore-connect-interest textarea { resize: vertical; }
+.restore-connect-consent { grid-template-columns: 18px 1fr; align-items: start; gap: 9px !important; font-size: .9rem !important; font-weight: 400 !important; }
+.restore-connect-consent input { width: 17px; height: 17px; margin: 2px 0 0; accent-color: var(--coral-deep); }
+.restore-connect-interest .restore-connect-contact { width: 100%; }
+.restore-connect-form-success { margin: 0; padding: 11px 13px; border-radius: 9px; background: #e8eddf; color: #37452d !important; }
+.restore-connect-honeypot { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.restore-connect-admin-notes { min-width: 230px; white-space: normal !important; }
+
+@media (max-width: 560px) {
+  .restore-connect-page .booking-intro h1 { font-size: clamp(2.1rem, 10vw, 3rem); }
+  .restore-connect-mark { min-height: 112px; }
+}
+
 .flow-mama-booking .booking-intro h1,
 .stay-and-play-booking .booking-intro h1 { font-weight: 800; line-height: 1.02; letter-spacing: -0.03em; }
 .flow-mama-booking .booking-intro h1 em,
