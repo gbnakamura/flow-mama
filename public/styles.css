@@ -142,3 +142,13 @@ header.scrolled{box-shadow:0 8px 28px rgba(43,42,37,0.10);border-bottom-color:rg
 .sheet{opacity:0;visibility:hidden}
 .sheet.open{opacity:1;visibility:visible}
 body.menu-open{overflow:hidden}
+
+/* ---- hero height ----
+   Desktop keeps the original clamp. Phones use a share of the viewport
+   instead of a 500px floor: on a 390x844 handset the floor was 59% of the
+   screen and it did not grow on taller phones. svh is the stable unit here
+   because vh includes the area under Safari's collapsing URL bar. */
+#top{height:clamp(500px,58vw,720px)}
+@media (max-width:900px){
+  #top{height:84vh;height:84svh;min-height:540px;max-height:780px}
+}
