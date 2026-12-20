@@ -25,6 +25,7 @@ This file records meaningful changes to the Flow Mama website and booking system
 
 ### Changed
 
+- Rebuilt the homepage with the new design: video hero, a clearer class section, new photography of the group and the coffee half of the session, real pictures with the testimonials, and a full-screen menu on phones.
 - Changed the website typefaces to Gabarito for headings and buttons, Hanken Grotesk for body text, and Newsreader italic for short accent phrases.
 - Replaced the old logo in the homepage header, footer and gift voucher panel with the new wordmark.
 - Tidied the colour settings so the whole site, including the booking and voucher pages, uses one agreed set of brand colours.

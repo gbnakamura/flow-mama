@@ -4,12 +4,19 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Flow Mama Northfields — Mother &amp; Baby Fitness + Social</title>
-  <meta name="description" content="Flow Mama Northfields — 45 minutes of movement plus 45 minutes of coffee and chat. A mother &amp; baby fitness and social class on Mondays at Northfields Community Centre, W13." />
-  <meta property="og:title" content="Flow Mama Northfields" />
-  <meta property="og:description" content="Mother &amp; Baby Fitness + Social Session. Mondays at Northfields Community Centre, W13." />
-  <meta property="og:type" content="website" />
-  <meta property="og:image" content="images/hero.jpg" />
+  <meta name="description" content="Mother &amp; baby fitness in Northfields, W13. 45 minutes of movement, 45 of coffee and chat. Mondays at Northfields Community Centre." />
+  <link rel="canonical" href="https://www.flowmamanorthfields.com/" />
   <meta name="theme-color" content="#f8efe0" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Flow Mama Northfields" />
+  <meta property="og:locale" content="en_GB" />
+  <meta property="og:url" content="https://www.flowmamanorthfields.com/" />
+  <meta property="og:title" content="Flow Mama Northfields — Mother &amp; Baby Fitness + Social" />
+  <meta property="og:description" content="Mother &amp; baby fitness in Northfields, W13. 45 minutes of movement, 45 of coffee and chat." />
+  <meta property="og:image" content="/media/hero-poster-v2.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="/media/hero-poster-v2.jpg" />
 
   <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
   <link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png" />
@@ -23,397 +30,384 @@
   <!-- Gabarito: headings and buttons. Hanken Grotesk: body and labels. Newsreader italic: short accent phrases. -->
   <link href="https://fonts.googleapis.com/css2?family=Gabarito:wght@400..900&family=Hanken+Grotesk:wght@300;400;500;600;700;800&family=Newsreader:ital,opsz,wght@1,6..72,300&display=swap" rel="stylesheet" />
 
-  <link rel="stylesheet" href="/styles.css?v=7aed653a4167" />
+  <link rel="stylesheet" href="/styles.css?v=reskin-1" />
 
   <!-- Vercel Analytics -->
   <script defer src="/_vercel/insights/script.js"></script>
 </head>
 <body>
+<!-- ============ HEADER ============ -->
+<header class="athop" style="position:sticky;top:0;z-index:40;background:#ffffff;border-bottom:1px solid #e8e2d7;box-shadow:none;transition:background-color .28s ease,box-shadow .25s ease,border-color .25s ease">
+<div class="wrap headrow">
+<button type="button" class="burger" aria-label="Open menu" aria-expanded="false" aria-controls="mobmenu" id="burger" aria-controls="mobmenu" aria-expanded="false"><span></span><span></span><span></span></button>
+<a href="#top" class="brand" aria-label="Flow Mama, home" style="flex:0 0 auto;display:block;text-decoration:none"><img class="logo-ink" src="/brand/flowmama-horizontal-coral.svg" alt="Flow Mama Northfields" width="1795" height="309" style="width:124px;height:auto"><img class="logo-cream" src="/brand/flowmama-horizontal-cream-light.svg" alt="Flow Mama Northfields" width="1795" height="309" style="width:124px;height:auto"></a>
+<nav class="nav navdesk" aria-label="Main" style="display:flex;flex-wrap:wrap;align-items:center;gap:clamp(14px,1.9vw,28px);margin-left:auto">
+<a href="#about">About</a>
+<a href="#classes">Classes</a>
+<a href="#amber">Meet Amber</a>
+<a href="#words">Reviews</a>
+<a href="#pricing">Pricing</a>
+<a href="#faq">FAQs</a>
+</nav>
+<a href="/book" class="btn btn-coral mobbook">Book</a>
+<a href="/book" class="btn btn-coral headcta" style="flex:0 0 auto;padding:12px 24px;font-size:14px">Book a class</a>
+</div>
+</header>
 
-  <!-- ===== NAV ===== -->
-  <header class="nav" id="nav">
-    <a href="#top" class="nav__brand" aria-label="Flow Mama Northfields — home">
-      <img src="/brand/flowmama-horizontal-coral.svg" alt="Flow Mama Northfields" width="1795" height="309" class="nav__logo" />
-    </a>
-    <nav class="nav__links" aria-label="Primary">
-      <a href="#about">About</a>
-      <a href="#classes">Classes</a>
-      <a href="/restore-and-connect">Restore &amp; Connect</a>
-      <a href="/gift-vouchers">Gift vouchers</a>
-      <a href="#gallery">Inside</a>
-      <a href="#pricing">Pricing</a>
-      <a href="#contact">Contact</a>
-    </nav>
-    <a href="/book" class="nav__cta">
-      Book a class
-      <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M3 11L11 3M11 3H5M11 3V9" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
-    </a>
-    <button class="nav__menu" aria-label="Open menu" id="navMenu">
-      <span></span><span></span><span></span>
-    </button>
-  </header>
+<div id="mobmenu" class="sheet " role="dialog" aria-modal="true" aria-label="Menu">
+<div class="top">
+<img src="/brand/flowmama-horizontal-cream-light.svg" alt="Flow Mama Northfields" width="1795" height="309" style="width:112px;height:auto">
+<button type="button" class="x" aria-label="Close menu" data-close-menu><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+</div>
+<nav aria-label="Main">
+<a href="#about" data-close-menu>About</a>
+<a href="#classes" data-close-menu>Classes</a>
+<a href="#amber" data-close-menu>Meet Amber</a>
+<a href="#words" data-close-menu>Reviews</a>
+<a href="#pricing" data-close-menu>Pricing</a>
+<a href="#faq" data-close-menu>FAQs</a>
+</nav>
+<div class="foot">
+<a href="/book" class="btn btn-coral" data-close-menu style="text-align:center">Book a class</a>
+<a href="mailto:amber@flowmamanorthfields.com" class="mail">amber@flowmamanorthfields.com</a>
+<a href="https://www.instagram.com/flowmamanorthfields/" class="mail">@flowmamanorthfields</a>
+</div>
+</div>
 
-  <!-- Mobile menu -->
-  <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
-    <a href="#about">About</a>
-    <a href="#classes">Classes</a>
-    <a href="/restore-and-connect">Restore &amp; Connect</a>
-    <a href="/gift-vouchers">Gift vouchers</a>
-    <a href="#gallery">Inside</a>
-    <a href="#pricing">Pricing</a>
-    <a href="#contact">Contact</a>
-    <a href="/book" class="mobile-menu__cta">Book a class →</a>
-  </div>
+<!-- ============ HERO ============ -->
+<section id="top" style="position:relative;height:clamp(500px,58vw,720px);overflow:hidden;background:#2b2a25">
+<video src="/media/hero-loop-v2.mp4" poster="/media/hero-poster-v2.jpg" autoplay muted loop playsinline aria-label="A Flow Mama class in progress: mums on mats with babies and toys around them" style="width:100%;height:100%;object-fit:cover;object-position:center 40%"></video>
+<div class="herotop" aria-hidden="true" style="position:absolute;left:0;right:0;top:0;height:180px;background:linear-gradient(to bottom,rgba(28,27,24,0.58) 0%,rgba(28,27,24,0.50) 40%,rgba(28,27,24,0) 100%)"></div>
+<div class="heroin" style="position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:clamp(32px,4.5vw,72px) clamp(24px,5vw,64px);color:#fcf7ed;text-shadow:0 1px 2px rgba(28,27,24,.34),0 2px 18px rgba(28,27,24,.46)">
+<h1 style="font-size:clamp(38px,5.2vw,76px);max-width:18ch;color:#fcf7ed;line-height:1.05">A morning that feels like <em class="ser">yours again</em>.</h1>
+<p style="margin-top:clamp(16px,1.8vw,26px);font-size:clamp(19px,1.7vw,24px);font-weight:700;max-width:42ch;line-height:1.45;color:#fcf7ed">Mother &amp; baby fitness classes in Northfields</p>
+<div style="display:flex;justify-content:center;margin-top:clamp(24px,2.8vw,36px)">
+<a href="/book" class="btn btn-coral" style="text-shadow:none;padding:16px 34px;font-size:17px">Book a class</a>
+</div>
+</div>
+</section>
 
-  <!-- ===== HERO ===== -->
-  <section class="hero" id="top">
-    <!-- Decorative floating shapes -->
-    <div class="float float--1" aria-hidden="true"></div>
-    <div class="float float--2" aria-hidden="true"></div>
-    <div class="float float--3" aria-hidden="true"></div>
+<!-- ============ EQUATION STRIP ============ -->
+<div class="wrap eqdesk" style="display:flex;flex-wrap:wrap;justify-content:center;align-items:baseline;gap:clamp(12px,1.8vw,22px);padding-block:clamp(26px,3vw,40px);font-family:'Newsreader',serif;font-size:clamp(17px,1.5vw,21px);font-style:italic;color:#5a554b">
+<span>45 minutes of movement</span><span style="color:#ed8a7b;font-style:normal">+</span>
+<span>45 minutes of coffee &amp; chat</span><span style="color:#ed8a7b;font-style:normal">=</span>
+<span style="color:#2b2a25">a morning that feels like yours</span>
+</div>
+<div class="tickwrap" aria-label="45 minutes of movement plus 45 minutes of coffee and chat equals a morning that feels like yours">
+<div class="tick">
+<div class="run"><span>45 minutes of movement</span><i>+</i><span>45 minutes of coffee &amp; chat</span><i>=</i><span style="color:#2b2a25">a morning that feels like yours</span><i>·</i><span>45 minutes of movement</span><i>+</i><span>45 minutes of coffee &amp; chat</span><i>=</i><span style="color:#2b2a25">a morning that feels like yours</span><i>·</i></div>
+<div class="run dup" aria-hidden="true"><span>45 minutes of movement</span><i>+</i><span>45 minutes of coffee &amp; chat</span><i>=</i><span style="color:#2b2a25">a morning that feels like yours</span><i>·</i><span>45 minutes of movement</span><i>+</i><span>45 minutes of coffee &amp; chat</span><i>=</i><span style="color:#2b2a25">a morning that feels like yours</span><i>·</i></div>
+</div>
+</div>
 
-    <div class="hero__inner">
-      <div class="hero__copy">
-        <h1 class="hero__title">
-          <span class="hero__line reveal" data-delay="1">Dear Mums of</span>
-          <span class="hero__line hero__line--accent reveal" data-delay="2">
-            Northfields<span class="hero__heart" aria-hidden="true">
-              <svg viewBox="0 0 60 44" fill="none"><path d="M4 18 C 4 8, 18 4, 24 14 C 30 4, 44 8, 44 18 C 44 30, 24 42, 24 42 C 24 42, 4 30, 4 18 Z M 44 18 C 50 12, 58 14, 58 22" stroke="currentColor" stroke-width="3" stroke-linecap="round" fill="none"/></svg>
-            </span>
-          </span>
-          <span class="hero__line hero__line--small reveal" data-delay="3">a soft place to land.</span>
-        </h1>
-        <p class="hero__lede reveal" data-delay="4">
-          Forty-five minutes of movement. Forty-five minutes of coffee &amp; chat.
-          A regulated mama, a happy baby, a morning that feels like yours again.
-        </p>
-        <div class="hero__actions reveal" data-delay="5">
-          <a href="/book" class="btn btn--primary">
-            Reserve a spot
-            <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 13L13 3M13 3H6M13 3V10" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
-          </a>
-          <a href="#classes" class="btn btn--ghost">See the schedule</a>
-        </div>
-      </div>
+<!-- ============ ABOUT ============ -->
+<section id="about" style="background:#f8efe0">
+<div class="wrap" style="padding-block:clamp(56px,6vw,96px);text-align:center">
+<p class="cap">About</p>
+<h2 style="font-size:clamp(32px,4vw,56px);margin:16px auto 0;max-width:19ch">Not powering through. <em class="ser" style="color:#c75c48">Regulating together.</em></h2>
+<p style="margin:24px auto 0;max-width:54ch;font-size:18px;line-height:1.7;color:#5a554b">Most postnatal classes ask you to push. This one asks you to settle. Movement that steadies your nervous system, babies and toddlers welcome in the middle of it, and a room of local mums who know exactly what kind of week you've had.</p>
+<div class="g3" style="gap:clamp(18px,2.4vw,34px);margin-top:clamp(36px,4vw,56px);text-align:left">
+<div class="lift" style="background:#ffffff;border-radius:26px;padding:30px 28px 32px">
+<svg viewBox="0 0 48 48" aria-hidden="true" style="width:38px;height:38px"><g fill="none" stroke="#c75c48" stroke-width="2.4" stroke-linecap="round"><path d="M8 30c4-9 10-13 16-13s12 4 16 13"/><circle cx="24" cy="31" r="2.6" fill="#c75c48" stroke="none"/></g></svg>
+<h3 style="font-size:21px;margin-top:16px">Regulate</h3>
+<p style="margin-top:10px;font-size:15px;line-height:1.66;color:#5a554b">Movement designed to settle the nervous system and rebuild strength, at the pace a postnatal body actually wants.</p>
+</div>
+<div class="lift" style="background:#ffffff;border-radius:26px;padding:30px 28px 32px">
+<svg viewBox="0 0 48 48" aria-hidden="true" style="width:38px;height:38px"><g fill="none" stroke="#c75c48" stroke-width="2.4" stroke-linecap="round"><path d="M24 8v12M24 28v12M8 24h12M28 24h12"/><path d="M15 15l6 6M27 27l6 6M33 15l-6 6M21 27l-6 6"/></g></svg>
+<h3 style="font-size:21px;margin-top:16px">Include</h3>
+<p style="margin-top:10px;font-size:15px;line-height:1.66;color:#5a554b">Babies and toddlers are part of the workout, not distractions. Nobody minds the crying. Everyone's been there.</p>
+</div>
+<div class="lift" style="background:#ffffff;border-radius:26px;padding:30px 28px 32px">
+<svg viewBox="0 0 48 48" aria-hidden="true" style="width:38px;height:38px"><g fill="none" stroke="#c75c48" stroke-width="2.4" stroke-linecap="round"><path d="M12 20h20v10a8 8 0 0 1-8 8h-4a8 8 0 0 1-8-8z"/><path d="M32 23h3a4 4 0 0 1 0 8h-3"/><path d="M18 10c0 3-2 3-2 5M25 10c0 3-2 3-2 5"/></g></svg>
+<h3 style="font-size:21px;margin-top:16px">Connect</h3>
+<p style="margin-top:10px;font-size:15px;line-height:1.66;color:#5a554b">Hot coffee. Three uninterrupted sentences. Sometimes more. The half of the morning nobody expects to need most.</p>
+</div>
+</div>
+</div>
+</section>
 
-      <div class="hero__image-wrap reveal" data-delay="3">
-        <div class="hero__image-frame">
-          <img src="images/hero.jpg" alt="Amber holding a plank with a smiling toddler balanced on her back during Flow Mama class" />
-        </div>
-        <div class="hero__sticker" aria-hidden="true">
-          <div class="sticker-inner">
-            <svg viewBox="0 0 200 200" class="sticker-text">
-              <defs>
-                <path id="circlePath" d="M 100,100 m -70,0 a 70,70 0 1,1 140,0 a 70,70 0 1,1 -140,0"/>
-              </defs>
-              <text>
-                <textPath href="#circlePath" textLength="440" lengthAdjust="spacingAndGlyphs">
-                  MOVE · MEET · MAMA · 
-                </textPath>
-              </text>
-            </svg>
-            <span class="sticker-heart">♡</span>
-          </div>
-        </div>
-      </div>
-    </div>
+<!-- ============ CLASSES ============ -->
+<section id="classes">
+<div class="wrap" style="padding-block:clamp(56px,6vw,96px)">
+<div style="display:flex;flex-wrap:wrap;gap:16px;align-items:baseline;justify-content:space-between">
+<div>
+<p class="cap">Classes</p>
+<h2 style="font-size:clamp(32px,4vw,54px);margin-top:14px">Ninety minutes, <em class="ser" style="color:#c75c48">split in two.</em></h2>
+</div>
+<p class="cap" style="color:#6a6459">Mondays · Northfields Community Centre</p>
+</div>
+<p style="margin-top:20px;max-width:58ch;font-size:17px;line-height:1.7;color:#5a554b">Two classes every Monday, each ninety minutes. The first forty-five is movement. The second forty-five is coffee, and it matters just as much.</p>
+<div style="display:flex;flex-wrap:wrap;gap:clamp(18px,2.4vw,30px);margin-top:clamp(32px,3.6vw,46px)">
+<div class="lift" style="flex:1 1 320px;min-width:0;background:#fbddd5;border-radius:30px;padding:32px 30px 34px">
+<p class="cap" style="color:#8a4034">Early Flow</p>
+<h3 style="font-size:28px;margin-top:12px">09:20 – 10:50</h3>
+<p style="margin-top:14px;font-size:16px;line-height:1.68;color:#5a554b">45 minutes of movement, then 45 of coffee and chat. The busier of the two, and the one most new mums start with.</p>
+</div>
+<div class="lift" style="flex:1 1 320px;min-width:0;background:#f8efe0;border-radius:30px;padding:32px 30px 34px">
+<p class="cap" style="color:#6a6459">Late Flow</p>
+<h3 style="font-size:28px;margin-top:12px">11:00 – 12:30</h3>
+<p style="margin-top:14px;font-size:16px;line-height:1.68;color:#5a554b">The same ninety minutes, later. Easier if your baby naps early, or if mornings are not yet a thing that happens on time.</p>
+</div>
 
-    <!-- Formula ticker -->
-    <div class="ticker">
-      <div class="ticker__track">
-        <span class="ticker__item">45 mins movement</span>
-        <span class="ticker__plus">+</span>
-        <span class="ticker__item">45 mins coffee &amp; chat</span>
-        <span class="ticker__equals">=</span>
-        <span class="ticker__item ticker__item--accent">regulated mama</span>
-        <span class="ticker__dot">✦</span>
-        <span class="ticker__item">45 mins movement</span>
-        <span class="ticker__plus">+</span>
-        <span class="ticker__item">45 mins coffee &amp; chat</span>
-        <span class="ticker__equals">=</span>
-        <span class="ticker__item ticker__item--accent">regulated mama</span>
-        <span class="ticker__dot">✦</span>
-        <span class="ticker__item">45 mins movement</span>
-        <span class="ticker__plus">+</span>
-        <span class="ticker__item">45 mins coffee &amp; chat</span>
-        <span class="ticker__equals">=</span>
-        <span class="ticker__item ticker__item--accent">regulated mama</span>
-        <span class="ticker__dot">✦</span>
-      </div>
-    </div>
-  </section>
+</div>
+<ul style="margin:26px 0 0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:10px 22px;font-size:15px;color:#5a554b">
+<li>Mats &amp; props provided</li><li>Babies from 8 weeks welcome</li><li>Coffee, tea &amp; snacks provided</li></ul>
+<p style="margin-top:20px;font-family:'Newsreader',serif;font-style:italic;font-size:18px;color:#5a554b">Next block starts [DATE TO CONFIRM] — 10 Mondays, booked as a block.</p>
+</div>
+</section>
 
-  <!-- ===== GIFT VOUCHERS ===== -->
-  <section class="gift-feature" aria-labelledby="gift-feature-title">
-    <div class="gift-feature__inner">
-      <div class="gift-feature__copy">
-        <p class="section__eyebrow">New · Gift vouchers</p>
-        <h2 class="section__title" id="gift-feature-title">The perfect gift<br /><em>for a new mama.</em></h2>
-        <p class="gift-feature__lede">A little time for her. Movement, coffee &amp; connection.</p>
-        <p class="gift-feature__price">Class packs from £60</p>
-        <a href="/gift-vouchers" class="btn btn--primary">Shop gift vouchers <span aria-hidden="true">→</span></a>
-      </div>
-      <div class="gift-feature__art" aria-hidden="true">
-        <div class="gift-feature__card">
-          <img src="/brand/flowmama-stacked-ink.svg" alt="" width="1010" height="647" class="gift-feature__logo" />
-          <span class="gift-feature__label">Gift voucher</span>
-          <svg class="gift-feature__heart" viewBox="0 0 440 160" fill="none">
-            <path d="M12 136C78 99 126 146 200 118C244 101 307 51 284 22C263-5 228 21 224 49C220 20 189 2 173 23C145 59 207 112 255 121C320 139 359 91 427 109" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
-          </svg>
-          <p class="gift-feature__message">A little Flow, just for you.</p>
-        </div>
-      </div>
-    </div>
-  </section>
+<!-- ============ IS THIS FOR ME ============ -->
+<section id="foryou" style="background:#2b2a25;color:#fcf7ed">
+<div class="wrap" style="padding-block:clamp(56px,6vw,92px)">
+<p class="cap" style="color:rgba(252,247,237,.6)">Is this for me?</p>
+<h2 style="font-size:clamp(30px,3.6vw,50px);margin-top:14px;max-width:20ch;color:#fcf7ed">If you're wondering whether you'd be <em class="ser" style="color:#ed8a7b">the odd one out</em> — you wouldn't.</h2>
+<div class="g2" style="gap:clamp(18px,2.4vw,32px);margin-top:clamp(34px,3.8vw,50px)">
+<div style="border-top:1px solid rgba(252,247,237,.2);padding-top:22px">
+<h3 style="font-size:19px;color:#fcf7ed">Your baby cries. Loudly.</h3>
+<p style="margin-top:10px;font-size:16px;line-height:1.68;color:rgba(252,247,237,.78)">So does everyone's. Nobody looks up. You feed, change, soothe, and pick the movement back up whenever you're ready.</p>
+</div>
+<div style="border-top:1px solid rgba(252,247,237,.2);padding-top:22px">
+<h3 style="font-size:19px;color:#fcf7ed">You haven't exercised since before.</h3>
+<p style="margin-top:10px;font-size:16px;line-height:1.68;color:rgba(252,247,237,.78)">Most people here haven't either. Everything is adapted, and nothing is timed, counted or compared.</p>
+</div>
+<div style="border-top:1px solid rgba(252,247,237,.2);padding-top:22px">
+<h3 style="font-size:19px;color:#fcf7ed">You're not sure your body is ready.</h3>
+<p style="margin-top:10px;font-size:16px;line-height:1.68;color:rgba(252,247,237,.78)">[PLACEHOLDER — Amber to confirm: weeks postpartum, C-section recovery, pelvic floor and diastasis guidance.]</p>
+</div>
+<div style="border-top:1px solid rgba(252,247,237,.2);padding-top:22px">
+<h3 style="font-size:19px;color:#fcf7ed">You don't know anybody.</h3>
+<p style="margin-top:10px;font-size:16px;line-height:1.68;color:rgba(252,247,237,.78)">Neither did anyone, on their first Monday. That's rather the point of the second forty-five minutes.</p>
+</div>
+</div>
+</div>
+</section>
 
-  <!-- ===== ABOUT ===== -->
-  <section class="section about" id="about">
-    <div class="section__grid">
-      <div class="section__aside">
-        <p class="section__eyebrow">01 — About</p>
-      </div>
-      <div class="section__body">
-        <h2 class="section__title">
-          Not powering through.<br /><em>Regulating together.</em>
-        </h2>
-        <p class="lede">
-          We wanted to redefine postnatal fitness by shifting the focus from "powering through" to
-          "regulating together." A safe, integrated space where movement settles the nervous system,
-          babies and toddlers are welcomed into the flow, and local mothers have the opportunity to
-          build a genuine, unfiltered village.
-        </p>
+<!-- ============ MEET AMBER ============ -->
+<section id="amber">
+<div class="wrap" style="padding-block:clamp(56px,6vw,96px);display:flex;flex-wrap:wrap;gap:clamp(30px,4vw,64px);align-items:center">
+<div style="flex:1 1 360px;min-width:0">
+<img src="/media/amber-v2.jpg" alt="Amber, who leads the Flow Mama classes" loading="lazy" decoding="async" style="width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 32%;border-radius:280px 280px 14px 14px;background:#f8efe0;display:block">
+</div>
+<div style="flex:1.35 1 440px;min-width:0">
+<p class="cap">Meet Amber</p>
+<h2 style="font-size:clamp(30px,3.6vw,50px);margin-top:14px;max-width:16ch">The one who'll know <em class="ser" style="color:#c75c48">your baby's name.</em></h2>
+<p style="margin-top:22px;font-size:17px;line-height:1.72;color:#5a554b;max-width:62ch">[PLACEHOLDER BIO — to replace. Amber founded Flow Mama after her own postnatal year in West London, and trained in [QUALIFICATION] so that the class could do what she couldn't find anywhere else: take the baby seriously and take the mother seriously, in the same ninety minutes.]</p>
+<p style="margin-top:16px;font-size:17px;line-height:1.72;color:#5a554b;max-width:62ch">[PLACEHOLDER — a second paragraph on her training, how long she's been teaching, and anything a nervous first-timer would want to know about who's leading the room.]</p>
+<div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:26px">
+<span class="cap" style="background:#f8efe0;padding:9px 16px;border-radius:999px;color:#6a6459">[Qualification]</span>
+<span class="cap" style="background:#f8efe0;padding:9px 16px;border-radius:999px;color:#6a6459">[Years teaching]</span>
+<span class="cap" style="background:#f8efe0;padding:9px 16px;border-radius:999px;color:#6a6459">Mum of [N]</span>
+</div>
+</div>
+</div>
+</section>
 
-        <div class="about__media">
-          <img src="images/about.jpg" alt="Mums in a gentle plank with a baby playing nearby" />
-          <div class="about__badge">
-            <span class="about__badge-num">90</span>
-            <span class="about__badge-label">minute<br />reset</span>
-          </div>
-        </div>
+<!-- ============ INSIDE A SESSION ============ -->
+<section id="inside" style="background:#fbddd5">
+<div class="wrap" style="padding-block:clamp(56px,6vw,92px);text-align:center">
+<svg viewBox="0 0 64 64" aria-hidden="true" style="width:50px;height:50px;margin:0 auto 10px">
+<g fill="none" stroke="#c75c48" stroke-width="2.4" stroke-linecap="round">
+<path d="M32 58 V16"/>
+<path d="M32 42 C 20 40 15 31 17 24 C 26 25 32 33 32 42 Z"/>
+<path d="M32 34 C 44 32 49 23 47 16 C 38 17 32 25 32 34 Z"/>
+</g>
+<circle cx="32" cy="11" r="3.4" fill="#8a9770"/>
+</svg>
+<p class="cap" style="color:#8a4034">Inside a session</p>
+<h2 style="font-size:clamp(30px,3.4vw,48px);margin:16px auto 0;max-width:21ch">Warm room, soft mats, <em class="ser" style="color:#c75c48">very loved babies.</em></h2>
+<div style="margin-top:clamp(34px,3.8vw,48px)">
+<div class="imgbox" style="border-radius:24px"><img src="/media/inside-group-v2.jpg" alt="Three mums mid-squat in a row, one holding her baby, toys spread on the mat in front of them" loading="lazy" decoding="async" style="width:100%;aspect-ratio:2.35/1;object-fit:cover;display:block"></div>
+<div class="g2" style="gap:clamp(16px,2.2vw,30px);margin-top:clamp(16px,2.2vw,30px)">
+<div class="imgbox" style="border-radius:24px"><img src="/media/inside-toddler-v2.jpg" alt="Amber on all fours with a toddler riding on her back, both laughing" loading="lazy" decoding="async" style="width:100%;aspect-ratio:3/2;object-fit:cover;display:block"></div>
+<div class="imgbox" style="border-radius:24px"><img src="/media/inside-coffee-v2.jpg" alt="A mum sitting on a mat with her toddler, being handed a coffee by another mum" loading="lazy" decoding="async" style="width:100%;aspect-ratio:3/2;object-fit:cover;object-position:50% 36%;display:block"></div>
+</div>
+</div>
+</div>
+</section>
 
-        <ul class="pillars">
-          <li class="pillar">
-            <span class="pillar__num">01</span>
-            <h3>Regulate</h3>
-            <p>Movement designed to settle the nervous system and build stability.</p>
-          </li>
-          <li class="pillar">
-            <span class="pillar__num">02</span>
-            <h3>Include</h3>
-            <p>The Awake Baby &amp; Active Toddler philosophy: little ones are part of the workout, not distractions.</p>
-          </li>
-          <li class="pillar">
-            <span class="pillar__num">03</span>
-            <h3>Connect</h3>
-            <p>A genuine, unfiltered village of local mothers. Hot coffee. Three uninterrupted sentences. Sometimes more.</p>
-          </li>
-        </ul>
-      </div>
-    </div>
-  </section>
+<!-- ============ TESTIMONIALS ============ -->
+<section id="words">
+<div class="wrap" style="padding-block:clamp(56px,6vw,92px)">
+<div style="display:flex;flex-wrap:wrap;gap:16px;align-items:baseline;justify-content:space-between">
+<h2 style="font-size:clamp(30px,3.6vw,50px)">What the mums <em class="ser" style="color:#c75c48">actually say.</em></h2>
+<p class="cap" style="color:#6a6459">Placeholder quotes — awaiting real ones</p>
+</div>
+<div style="display:flex;flex-wrap:wrap;gap:clamp(18px,2.4vw,30px);margin-top:clamp(30px,3.4vw,44px)">
+<figure class="lift" style="flex:1 1 280px;min-width:0;margin:0;background:#f8efe0;border-radius:30px;padding:32px 30px 34px;display:flex;flex-direction:column;gap:20px">
+<blockquote style="margin:0;font-size:17px;line-height:1.62">“I spent the first class apologising every time he cried. By the third I'd stopped noticing — everyone's baby was doing the same thing.”</blockquote>
+<figcaption style="display:flex;align-items:center;gap:13px;margin-top:auto">
+<img src="/media/voice-1-v2.jpg" alt="" aria-hidden="true" width="48" height="48" loading="lazy" decoding="async" style="width:48px;height:48px;flex:0 0 auto;border-radius:50%;object-fit:cover;background:#ed8a7b">
+<span style="font-size:14px;line-height:1.45;color:#5a554b"><strong style="color:#2b2a25;font-weight:700">Hannah</strong><br>Mum to Otis, 5 months</span>
+</figcaption>
+</figure>
+<figure class="lift" style="flex:1 1 280px;min-width:0;margin:0;background:#f8efe0;border-radius:30px;padding:32px 30px 34px;display:flex;flex-direction:column;gap:20px">
+<blockquote style="margin:0;font-size:17px;line-height:1.62">“The first exercise I'd done since my section that didn't feel like pushing my luck. Amber actually asked how I was healing before we started.”</blockquote>
+<figcaption style="display:flex;align-items:center;gap:13px;margin-top:auto">
+<img src="/media/voice-2-v2.jpg" alt="" aria-hidden="true" width="48" height="48" loading="lazy" decoding="async" style="width:48px;height:48px;flex:0 0 auto;border-radius:50%;object-fit:cover;background:#8a9770">
+<span style="font-size:14px;line-height:1.45;color:#5a554b"><strong style="color:#2b2a25;font-weight:700">Priya</strong><br>Mum to Mira, 4 months</span>
+</figcaption>
+</figure>
+<figure class="lift" style="flex:1 1 280px;min-width:0;margin:0;background:#f8efe0;border-radius:30px;padding:32px 30px 34px;display:flex;flex-direction:column;gap:20px">
+<blockquote style="margin:0;font-size:17px;line-height:1.62">“I came for the exercise. I stayed because it's the only ninety minutes a week where I talk to adults who get it.”</blockquote>
+<figcaption style="display:flex;align-items:center;gap:13px;margin-top:auto">
+<img src="/media/voice-3-v2.jpg" alt="" aria-hidden="true" width="48" height="48" loading="lazy" decoding="async" style="width:48px;height:48px;flex:0 0 auto;border-radius:50%;object-fit:cover;background:#fbddd5">
+<span style="font-size:14px;line-height:1.45;color:#5a554b"><strong style="color:#2b2a25;font-weight:700">Steph</strong><br>Mum to Wren, 9 months</span>
+</figcaption>
+</figure>
+</div>
+</div>
+</section>
 
-  <!-- ===== CLASSES ===== -->
-  <section class="section classes" id="classes">
-    <div class="section__grid">
-      <div class="section__aside">
-        <p class="section__eyebrow">02 — Classes</p>
-      </div>
-      <div class="section__body">
-        <h2 class="section__title">
-          Ninety minutes,<br /><em>split in two.</em>
-        </h2>
+<!-- ============ PRICING ============ -->
+<section id="pricing" style="background:#f8efe0">
+<div class="wrap" style="padding-block:clamp(56px,6vw,96px)">
+<div style="text-align:center">
+<p class="cap">Pricing</p>
+<h2 style="font-size:clamp(30px,3.6vw,50px);margin-top:14px">Try it once before you <em class="ser" style="color:#c75c48">commit to anything.</em></h2>
+<p style="margin:20px auto 0;max-width:50ch;font-size:17px;line-height:1.7;color:#5a554b">Most people book the block. If a drop-in is all you can commit to this week, that works too.</p>
+</div>
+<div style="display:flex;flex-wrap:wrap;gap:clamp(18px,2.4vw,28px);margin-top:clamp(34px,3.8vw,50px);align-items:stretch">
+<div class="lift" style="flex:1 1 260px;min-width:0;background:#ffffff;border-radius:30px;padding:34px 30px 36px;display:flex;flex-direction:column;border:2px solid #ed8a7b;position:relative">
+<span class="cap" style="position:absolute;top:-13px;left:30px;background:#ed8a7b;color:#2b2a25;padding:6px 14px;border-radius:999px;font-size:10px">Best value</span>
+<h3 style="font-size:22px">10 classes</h3>
+<p style="margin-top:12px;font-family:'Gabarito',sans-serif;font-size:42px;font-weight:700;line-height:1">£140</p>
+<p style="margin-top:6px;font-size:15px;color:#5a554b">£14.00 per class</p>
+<p style="margin-top:16px;font-size:15px;line-height:1.66;color:#5a554b;flex:1">The whole block, same spot every Monday. The cheapest way in, and the one where you actually make friends.</p>
+<a href="/book" class="btn btn-coral" style="margin-top:24px;text-align:center">Book 10 classes</a>
+</div>
+<div class="lift" style="flex:1 1 260px;min-width:0;background:#ffffff;border-radius:30px;padding:34px 30px 36px;display:flex;flex-direction:column">
+<h3 style="font-size:22px">6 classes</h3>
+<p style="margin-top:12px;font-family:'Gabarito',sans-serif;font-size:42px;font-weight:700;line-height:1">£96</p>
+<p style="margin-top:6px;font-size:15px;color:#5a554b">£16.00 per class</p>
+<p style="margin-top:16px;font-size:15px;line-height:1.66;color:#5a554b;flex:1">Six of the ten, if the whole block is more than you want to commit to in one go.</p>
+<a href="/book" class="btn" style="margin-top:24px;text-align:center">Book 6 classes</a>
+</div>
+<div class="lift" style="flex:1 1 260px;min-width:0;background:#ffffff;border-radius:30px;padding:34px 30px 36px;display:flex;flex-direction:column">
+<h3 style="font-size:22px">Drop-in</h3>
+<p style="margin-top:12px;font-family:'Gabarito',sans-serif;font-size:42px;font-weight:700;line-height:1">£22</p>
+<p style="margin-top:6px;font-size:15px;color:#5a554b">One class, subject to availability</p>
+<p style="margin-top:16px;font-size:15px;line-height:1.66;color:#5a554b;flex:1">For a week you can only just commit to. Block bookers get the spots first.</p>
+<a href="/book" class="btn" style="margin-top:24px;text-align:center">Book a drop-in</a>
+</div>
+</div>
+<p style="margin-top:24px;text-align:center;font-size:15px;color:#6a6459"><a href="/gift-vouchers" style="color:#c75c48;text-decoration:underline;text-underline-offset:3px">Gift vouchers</a> from £60 — a reliable present for someone in their first year.</p>
+</div>
+</section>
 
-        <div class="parts">
-          <article class="part">
-            <div class="part__head">
-              <span class="part__label">Part 1 — 45 min</span>
-              <h3>Move, don't melt.</h3>
-            </div>
-            <p>
-              Exercise designed to help you feel supported and build stability. Babies and toddlers
-              are part of the workout, not distractions. We use their weight, their noises, and
-              their needs to guide our routines.
-            </p>
-          </article>
+<!-- ============ FAQ ============ -->
+<section id="faq">
+<div class="wrap" style="padding-block:clamp(56px,6vw,96px);display:flex;flex-wrap:wrap;gap:clamp(30px,4vw,64px)">
+<div style="flex:1 1 260px;min-width:0">
+<p class="cap">FAQs</p>
+<h2 style="font-size:clamp(30px,3.6vw,48px);margin-top:14px;max-width:12ch">The things you'd <em class="ser" style="color:#c75c48">rather not ask.</em></h2>
+<p style="margin-top:20px;font-size:16px;line-height:1.7;color:#5a554b;max-width:40ch">Still unsure? Email Amber and ask directly — she'd far rather you did.</p>
+<a href="mailto:amber@flowmamanorthfields.com" class="btn" style="margin-top:22px">Email Amber</a>
+</div>
+<div style="flex:999 1 460px;min-width:0">
+<details class="faq">
+<summary>How soon after birth can I come?<svg class="chev" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></summary>
+<p class="ans">Babies are welcome from eight weeks. [PLACEHOLDER — whether that differs after a C-section.]</p>
+</details>
+<details class="faq">
+<summary>I had a C-section. Is this safe for me?<svg class="chev" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></summary>
+<p class="ans">[PLACEHOLDER — Amber to confirm recovery guidance, sign-off needed, and how movements are adapted.]</p>
+</details>
+<details class="faq">
+<summary>What if my baby cries the whole time?<svg class="chev" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></summary>
+<p class="ans">Then your baby cries the whole time, and nobody minds. Feed, change, pace the room, step out — pick it back up whenever you're ready. This is the single most common worry and the one that disappears fastest.</p>
+</details>
+<details class="faq">
+<summary>What about my pelvic floor, or diastasis?<svg class="chev" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></summary>
+<p class="ans">[PLACEHOLDER — Amber to confirm how this is screened and adapted for.]</p>
+</details>
+<details class="faq">
+<summary>What should I bring?<svg class="chev" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></summary>
+<p class="ans">Less than you think. Mats and props are provided, and so are coffee, tea and snacks. [PLACEHOLDER — a blanket for the baby, water, and whether there are nappy change facilities.]</p>
+</details>
+<details class="faq">
+<summary>Where do I put the buggy?<svg class="chev" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></summary>
+<p class="ans">[PLACEHOLDER — buggy parking at the community centre, step-free access, nearest parking and the walk from Northfields station.]</p>
+</details>
+<details class="faq">
+<summary>What happens if I miss a class?<svg class="chev" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></summary>
+<p class="ans">[PLACEHOLDER — catch-up policy. Worth stating plainly before anyone commits to a block: babies get ill, and this is the question that decides it for a lot of people.]</p>
+</details>
+<details class="faq">
+<summary>My toddler is walking now. Can we still come?<svg class="chev" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></summary>
+<p class="ans">[PLACEHOLDER — upper age, and how walking toddlers are handled in the room.]</p>
+</details>
+</div>
+</div>
+</section>
 
-          <article class="part part--alt">
-            <div class="part__head">
-              <span class="part__label">Part 2 — 45 min</span>
-              <h3>Coffee &amp; catch-ups.</h3>
-            </div>
-            <p>
-              Little ones roam and play, while we attempt to finish a full cup of coffee and at
-              least three full sentences before being interrupted.
-            </p>
-          </article>
-        </div>
+<!-- ============ CTA ============ -->
+<section id="book" style="background:#2b2a25;color:#fcf7ed">
+<div class="wrap" style="padding-block:clamp(56px,6vw,92px);display:flex;flex-wrap:wrap;gap:30px;align-items:center;justify-content:space-between">
+<div style="flex:1 1 420px;min-width:0">
+<h2 style="font-size:clamp(32px,4.2vw,56px);max-width:17ch;color:#fcf7ed">Come as you are, <em class="ser" style="color:#ed8a7b">baby in tow.</em></h2>
+<p style="margin-top:20px;max-width:48ch;font-size:17px;line-height:1.7;color:rgba(252,247,237,.78)">Book online, or send Amber a message if you'd rather ask something first. Mondays at Northfields Community Centre.</p>
+</div>
+<div style="display:flex;flex-wrap:wrap;gap:14px">
+<a href="/book" class="btn btn-coral">Book a class</a>
+<a href="mailto:amber@flowmamanorthfields.com" class="btn" style="background:rgba(252,247,237,.14);color:#fcf7ed">Ask a question</a>
+</div>
+</div>
+</section>
 
-        <h3 class="classes__subtitle">
-          Mondays at <em>Northfields Community Centre.</em>
-        </h3>
+<!-- ============ FOOTER ============ -->
+<footer style="background:#211f1b;color:rgba(252,247,237,0.78)">
+<div class="wrap" style="padding-block:clamp(44px,5vw,72px)">
+<div class="ftgrid">
 
-        <div class="classes__layout">
-          <div class="classes__image">
-            <img src="images/classes.jpg" alt="Amber performing a deep squat while holding a baby during class" />
-          </div>
+<div>
+<img src="/brand/flowmama-horizontal-cream-light.svg" alt="Flow Mama Northfields" width="1795" height="309" style="width:112px;height:auto">
+<p style="margin-top:16px;font-size:15px;line-height:1.6;max-width:30ch;color:rgba(252,247,237,0.7)">Mother &amp; baby fitness classes in Northfields, West London. Mondays, babies from 8 weeks.</p>
+</div>
 
-          <div class="schedule">
-            <article class="slot">
-              <div class="slot__time">
-                <span class="slot__day">Mon</span>
-                <span class="slot__hours">09:20<br /><small>– 10:50</small></span>
-              </div>
-              <div class="slot__body">
-                <h3>Early Flow</h3>
-                <ul class="slot__meta">
-                  <li><span>✦</span> 45 min movement + 45 min social</li>
-                  <li><span>✦</span> Mats &amp; props provided</li>
-                  <li><span>✦</span> Babies from 8 weeks welcome</li>
-                  <li><span>✦</span> Coffee, tea &amp; snacks provided</li>
-                </ul>
-              </div>
-            </article>
+<div>
+<p class="fthead">Explore</p>
+<div class="ftlist">
+<a href="#about">About</a>
+<a href="#classes">Classes</a>
+<a href="#amber">Meet Amber</a>
+<a href="#words">Reviews</a>
+<a href="#faq">FAQs</a>
+</div>
+</div>
 
-            <article class="slot slot--alt">
-              <div class="slot__time">
-                <span class="slot__day">Mon</span>
-                <span class="slot__hours">11:00<br /><small>– 12:30</small></span>
-              </div>
-              <div class="slot__body">
-                <h3>Late Flow</h3>
-                <ul class="slot__meta">
-                  <li><span>✦</span> 45 min movement + 45 min social</li>
-                  <li><span>✦</span> Mats &amp; props provided</li>
-                  <li><span>✦</span> Babies from 8 weeks welcome</li>
-                  <li><span>✦</span> Coffee, tea &amp; snacks provided</li>
-                </ul>
-              </div>
-            </article>
-          </div>
-        </div>
+<div>
+<p class="fthead">Classes</p>
+<div class="ftlist">
+<span>Mondays</span>
+<span>09:20 – 10:50</span>
+<span>11:00 – 12:30</span>
+<a href="#pricing">Pricing</a>
+<a href="/book">Book a class</a>
+<a href="/gift-vouchers">Gift vouchers</a>
+<a href="/restore-and-connect">Restore &amp; Connect</a>
+</div>
+</div>
 
-        <div class="programme">
-          <div class="programme__head">
-            <h3 class="programme__title">Dates for the diary</h3>
-          </div>
-          <ol class="programme__dates">
-            <li><span class="programme__week">Week 1</span><span class="programme__date">Mon 7 Sep</span></li>
-            <li><span class="programme__week">Week 2</span><span class="programme__date">Mon 14 Sep</span></li>
-            <li><span class="programme__week">Week 3</span><span class="programme__date">Mon 21 Sep</span></li>
-            <li><span class="programme__week">Week 4</span><span class="programme__date">Mon 28 Sep</span></li>
-            <li><span class="programme__week">Week 5</span><span class="programme__date">Mon 5 Oct</span></li>
-            <li><span class="programme__week">Week 6</span><span class="programme__date">Mon 12 Oct</span></li>
-            <li><span class="programme__week">Week 7</span><span class="programme__date">Mon 19 Oct</span></li>
-            <li><span class="programme__week">Week 8</span><span class="programme__date">Mon 2 Nov</span></li>
-            <li><span class="programme__week">Week 9</span><span class="programme__date">Mon 9 Nov</span></li>
-            <li><span class="programme__week">Week 10</span><span class="programme__date">Mon 16 Nov</span></li>
-          </ol>
-        </div>
-      </div>
-    </div>
-  </section>
+<div>
+<p class="fthead">Find us</p>
+<div class="ftlist">
+<span>Northfields Community Centre<br>W13 9SS</span>
+<a href="mailto:amber@flowmamanorthfields.com">amber@flowmamanorthfields.com</a>
+<a href="https://www.instagram.com/flowmamanorthfields/">@flowmamanorthfields</a>
+</div>
+<a href="/book" class="btn btn-coral" style="margin-top:20px">Book a class</a>
+</div>
 
-  <!-- ===== GALLERY ===== -->
-  <section class="gallery" id="gallery">
-    <div class="gallery__head">
-      <p class="section__eyebrow">03 — Inside a session</p>
-      <h2 class="section__title section__title--center">
-        Warm room, soft mats,<br /><em>very loved babies.</em>
-      </h2>
-    </div>
-    <div class="gallery__strip">
-      <figure class="gallery__item">
-        <img src="images/gallery-1.jpg" alt="Playmat set up in the middle of the class with mats arranged around it" loading="lazy" />
-      </figure>
-      <figure class="gallery__item">
-        <img src="images/gallery-2.jpg" alt="Downward dog poses with a curious baby in the foreground" loading="lazy" />
-      </figure>
-      <figure class="gallery__item">
-        <img src="images/gallery-3.jpg" alt="Coffee, tea and fruit set out for the social half of the class" loading="lazy" />
-      </figure>
-    </div>
-  </section>
-
-  <!-- ===== PRICING ===== -->
-  <section class="section pricing" id="pricing">
-    <div class="section__grid">
-      <div class="section__aside">
-        <p class="section__eyebrow">04 — Pricing</p>
-      </div>
-      <div class="section__body">
-        <h2 class="section__title">Ways<br />to <em>flow.</em></h2>
-
-        <div class="price-grid">
-          <div class="price-tile price-tile--best">
-            <span class="price-card__tag">Best value</span>
-            <p class="price-tile__count">10 classes</p>
-            <p class="price-tile__price"><span class="price-card__currency">£</span>140</p>
-            <p class="price-tile__per">£14.00 / class</p>
-          </div>
-
-          <div class="price-tile">
-            <p class="price-tile__count">6 classes</p>
-            <p class="price-tile__price"><span class="price-card__currency">£</span>96</p>
-            <p class="price-tile__per">£16.00 / class</p>
-          </div>
-
-          <div class="price-tile">
-            <p class="price-tile__count">Drop in</p>
-            <p class="price-tile__price"><span class="price-card__currency">£</span>22</p>
-            <p class="price-tile__per">Subject to availability</p>
-          </div>
-        </div>
-
-        <a href="/book" class="btn btn--primary btn--block">Book a class</a>
-      </div>
-    </div>
-  </section>
-
-  <!-- ===== CONTACT ===== -->
-  <section class="section contact" id="contact">
-    <div class="contact__inner">
-      <p class="section__eyebrow section__eyebrow--center">05 — Come say hi</p>
-      <h2 class="contact__title">
-        Ready to <em>flow</em>?<br />
-        We'd love to meet you.
-      </h2>
-      <p class="contact__lede">
-        Choose your dates and book online — or email or send a cheeky DM if you need a hand.
-        Come as you are, baby in tow.
-      </p>
-
-      <div class="contact__actions">
-        <a href="/book" class="btn btn--primary btn--large">
-          Book a class
-          <svg width="18" height="18" viewBox="0 0 16 16" fill="none"><path d="M3 13L13 3M13 3H6M13 3V10" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
-        </a>
-      </div>
-
-      <div class="contact__details">
-        <a href="mailto:amber@flowmamanorthfields.com" class="contact__link">
-          <span class="contact__link-label">Email</span>
-          <span class="contact__link-value">amber@flowmamanorthfields.com</span>
-        </a>
-        <a href="https://instagram.com/flowmamanorthfields" target="_blank" rel="noopener" class="contact__link">
-          <span class="contact__link-label">Instagram</span>
-          <span class="contact__link-value">@flowmamanorthfields</span>
-        </a>
-      </div>
-    </div>
-  </section>
-
-  <!-- ===== FOOTER ===== -->
-  <footer class="footer">
-    <div class="footer__inner">
-      <img src="/brand/flowmama-horizontal-cream-light.svg" alt="Flow Mama Northfields" width="1795" height="309" class="footer__logo" />
-      <p class="footer__meta">
-        Northfields Community Centre, W13 9SS<br />
-        © <span id="year"></span> Flow Mama. Made with care in West London.
-      </p>
-      <p class="footer__credit">Photography by Bumblebee Photography</p>
-    </div>
-  </footer>
-
-  <script src="/script.js?v=04bce9ecd83c"></script>
+</div>
+<div class="ftbar">
+<span>© <span id="year">2026</span> Flow Mama. Made with care in West London.</span>
+<span style="display:flex;flex-wrap:wrap;gap:10px 22px">
+<span>Photography by Bumblebee Photography</span>
+<a href="#top">Back to top</a>
+</span>
+</div>
+</div>
+</footer>
+  <script src="/script.js?v=reskin-1" defer></script>
 </body>
 </html>
