@@ -20,7 +20,14 @@ This file records meaningful changes to the Flow Mama website and booking system
 
 ### Added
 
+- Added the new Flow Mama wordmark in horizontal, stacked and profile versions, in every brand colour, ready to use across the website.
 - Added a MacBook setup guide, a demo preview launcher and plain-English instructions for editing and publishing the website.
+
+### Changed
+
+- Changed the website typefaces to Gabarito for headings and buttons, Hanken Grotesk for body text, and Newsreader italic for short accent phrases.
+- Replaced the old logo in the homepage header, footer and gift voucher panel with the new wordmark.
+- Tidied the colour settings so the whole site, including the booking and voucher pages, uses one agreed set of brand colours.
 
 ### Added
 

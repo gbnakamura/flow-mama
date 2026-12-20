@@ -15,11 +15,12 @@
   --sage-deep:    #6b7a55;
   --ink:          #2b2a25;
   --ink-soft:     #5a554b;
-  --line:         rgba(43, 42, 37, 0.12);
+  --line:         #e8e2d7;
 
   /* Type */
-  --font-display: 'Nunito', system-ui, sans-serif;
-  --font-body:    'Jost', system-ui, sans-serif;
+  --font-display: 'Gabarito', system-ui, sans-serif;
+  --font-body:    'Hanken Grotesk', system-ui, sans-serif;
+  --font-accent:  'Newsreader', Georgia, serif;
 
   /* Layout */
   --max:   1240px;
@@ -117,12 +118,12 @@ ul { list-style: none; }
 }
 
 .nav__logo {
-  height: 48px;
-  width: auto;
+  width: 152px;
+  height: auto;
   transition: transform 0.3s ease;
 }
 .nav__brand:hover .nav__logo {
-  transform: scale(1.05) rotate(-2deg);
+  transform: scale(1.03);
 }
 
 .nav__links {
@@ -1377,8 +1378,8 @@ ul { list-style: none; }
   gap: 20px;
 }
 .footer__logo {
-  height: 48px;
-  width: auto;
+  width: 152px;
+  height: auto;
 }
 .footer__meta {
   font-size: 14px;

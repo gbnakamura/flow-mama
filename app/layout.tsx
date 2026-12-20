@@ -1,10 +1,11 @@
 import type { Metadata } from "next";
-import { Nunito, Jost } from "next/font/google";
+import { Gabarito, Hanken_Grotesk, Newsreader } from "next/font/google";
 import { SiteAnalytics } from "@/components/site-analytics";
 import "./globals.css";
 
-const nunito = Nunito({ subsets: ["latin"], variable: "--font-nunito", display: "swap" });
-const jost = Jost({ subsets: ["latin"], style: ["normal", "italic"], variable: "--font-jost", display: "swap" });
+const gabarito = Gabarito({ subsets: ["latin"], variable: "--font-gabarito", display: "swap" });
+const hanken = Hanken_Grotesk({ subsets: ["latin"], variable: "--font-hanken", display: "swap" });
+const newsreader = Newsreader({ subsets: ["latin"], style: ["italic"], weight: ["300"], variable: "--font-newsreader", display: "swap" });
 
 export const metadata: Metadata = {
   title: {
@@ -27,7 +28,7 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="en" className={`${nunito.variable} ${jost.variable}`}>
+    <html lang="en" className={`${gabarito.variable} ${hanken.variable} ${newsreader.variable}`}>
       <body>{children}<SiteAnalytics /></body>
     </html>
   );
