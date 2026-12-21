@@ -5,7 +5,7 @@ import "./globals.css";
 
 const gabarito = Gabarito({ subsets: ["latin"], variable: "--font-gabarito", display: "swap" });
 const hanken = Hanken_Grotesk({ subsets: ["latin"], variable: "--font-hanken", display: "swap" });
-const newsreader = Newsreader({ subsets: ["latin"], style: ["italic"], weight: ["300"], variable: "--font-newsreader", display: "swap" });
+const newsreader = Newsreader({ subsets: ["latin"], style: ["italic"], weight: ["300", "400"], variable: "--font-newsreader", display: "swap" });
 
 export const metadata: Metadata = {
   title: {

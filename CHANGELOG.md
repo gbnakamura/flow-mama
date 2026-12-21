@@ -27,6 +27,7 @@ This file records meaningful changes to the Flow Mama website and booking system
 
 - Reworded the film section so it invites people to watch rather than describing photographs.
 - Removed the line under the film saying how long it runs.
+- Made the "45 minutes of movement" line a little larger and less faint, on both the desktop strip and the scrolling version on phones.
 - Made the Classes and "Is this for me?" photographs smaller so they sit beside the text rather than filling the width.
 - Kept the testimonials and pricing in three columns down to a narrower screen, so they no longer drop to two-and-one on a small laptop.
 - Replaced the homepage photo gallery with the full Flow Mama film, with its captions and music, which plays when someone presses play. It stops just before the end card, which still carries the old logo.

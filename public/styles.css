@@ -113,7 +113,7 @@ details.faq .ans{padding-bottom:22px;font-size:16px;line-height:1.68;color:#5a55
   .tickwrap{display:block;overflow:hidden;padding-block:15px;border-block:1px solid #e8e2d7}
   .tick{display:flex;width:max-content;animation:marq 26s linear infinite}
   .tick .run{display:flex;align-items:center;gap:0;padding-right:0}
-  .tick .run span{font-family:'Newsreader',serif;font-style:italic;font-size:17px;color:#5a554b;white-space:nowrap;padding-inline:14px}
+  .tick .run span{font-family:'Newsreader',serif;font-style:italic;font-weight:400;font-size:19px;color:#5a554b;white-space:nowrap;padding-inline:14px}
   .tick .run i{font-style:normal;color:#ed8a7b;font-size:14px}
 }
 @keyframes marq{from{transform:translateX(0)}to{transform:translateX(-50%)}}
