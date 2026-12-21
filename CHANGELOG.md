@@ -25,7 +25,7 @@ This file records meaningful changes to the Flow Mama website and booking system
 
 ### Changed
 
-- Replaced the homepage photo gallery with the Flow Mama film, which plays with sound when someone presses play.
+- Replaced the homepage photo gallery with the full Flow Mama film, with its captions and music, which plays when someone presses play. It stops just before the end card, which still carries the old logo.
 - Moved the class photographs up the page so the About, Classes and "Is this for me?" sections each have a picture.
 - Made the homepage video fill most of the screen on phones instead of stopping short.
 - Rebuilt the homepage with the new design: video hero, a clearer class section, new photography of the group and the coffee half of the session, real pictures with the testimonials, and a full-screen menu on phones.
