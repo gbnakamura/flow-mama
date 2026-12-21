@@ -20,7 +20,23 @@ This file records meaningful changes to the Flow Mama website and booking system
 
 ### Added
 
+- Added the new Flow Mama wordmark in horizontal, stacked and profile versions, in every brand colour, ready to use across the website.
 - Added a MacBook setup guide, a demo preview launcher and plain-English instructions for editing and publishing the website.
+
+### Changed
+
+- Reworded the film section so it invites people to watch rather than describing photographs.
+- Removed the line under the film saying how long it runs.
+- Made the "45 minutes of movement" line a little larger and less faint, on both the desktop strip and the scrolling version on phones.
+- Removed the photographs from the Classes and "Is this for me?" sections; both now lead straight from the heading into the content.
+- Kept the testimonials and pricing in three columns down to a narrower screen, so they no longer drop to two-and-one on a small laptop.
+- Replaced the homepage photo gallery with the full Flow Mama film, with its captions and music, which plays when someone presses play. It stops just before the end card, which still carries the old logo.
+- Moved a class photograph up into the About section.
+- Made the homepage video fill most of the screen on phones instead of stopping short.
+- Rebuilt the homepage with the new design: video hero, a clearer class section, new photography of the group and the coffee half of the session, real pictures with the testimonials, and a full-screen menu on phones.
+- Changed the website typefaces to Gabarito for headings and buttons, Hanken Grotesk for body text, and Newsreader italic for short accent phrases.
+- Replaced the old logo in the homepage header, footer and gift voucher panel with the new wordmark.
+- Tidied the colour settings so the whole site, including the booking and voucher pages, uses one agreed set of brand colours.
 
 ### Added
 

@@ -1,18 +1,20 @@
 :root {
   --cream: #f8efe0;
-  --cream-light: #fffaf2;
-  --cream-deep: #eee0c8;
+  --cream-light: #fcf7ed;
+  --cream-deep: #f1e4ce;
   --coral: #ed8a7b;
   --coral-deep: #d96f60;
   --coral-pale: #fbddd5;
   --sage: #8a9770;
-  --sage-deep: #64704f;
+  --sage-deep: #6b7a55;
   --ink: #2b2a25;
-  --ink-soft: #655f54;
-  --line: rgba(43, 42, 37, 0.14);
-  --display: var(--font-nunito), system-ui, sans-serif;
-  --body: var(--font-jost), system-ui, sans-serif;
+  --ink-soft: #5a554b;
+  --line: #e8e2d7;
+  --display: var(--font-gabarito), system-ui, sans-serif;
+  --body: var(--font-hanken), system-ui, sans-serif;
+  --accent: var(--font-newsreader), Georgia, serif;
 }
+
 
 * { box-sizing: border-box; }
 
