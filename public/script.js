@@ -37,6 +37,24 @@
     if (e.key === 'Escape') setMenu(false);
   });
 
+  /* --- promo film: reveal controls and play on click --- */
+  var promo = document.getElementById('promo');
+  var promoPlay = document.getElementById('promoplay');
+  if (promo && promoPlay) {
+    promoPlay.addEventListener('click', function () {
+      promo.parentNode.classList.add('playing');
+      promo.setAttribute('controls', '');
+      promo.play();
+      promo.focus();
+    });
+    promo.addEventListener('pause', function () {
+      if (promo.currentTime === 0 || promo.ended) {
+        promo.parentNode.classList.remove('playing');
+        promo.removeAttribute('controls');
+      }
+    });
+  }
+
   /* --- footer year --- */
   var year = document.getElementById('year');
   if (year) year.textContent = String(new Date().getFullYear());
