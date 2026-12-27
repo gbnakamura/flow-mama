@@ -1,7 +1,8 @@
 "use client";
 
 import { FormEvent, useEffect, useMemo, useRef, useState } from "react";
-import { ArrowLeft, Check, ChevronUp, LoaderCircle, LockKeyhole, ShoppingBag } from "lucide-react";
+import { ArrowLeft, Check, ChevronUp, LoaderCircle, ShoppingBag } from "lucide-react";
+import { SiteShell } from "@/components/site-shell";
 import type { AvailabilitySlot } from "@/lib/types";
 
 type BookingExperienceProps = {
@@ -78,6 +79,7 @@ export function BookingExperience({ slots }: BookingExperienceProps) {
   const [error, setError] = useState<string | null>(null);
   const [summaryVisible, setSummaryVisible] = useState(true);
   const summaryRef = useRef<HTMLElement>(null);
+  const formSectionRef = useRef<HTMLElement>(null);
 
   const unitPrice = priceFor(selected.size);
   const total = selected.size * unitPrice;
@@ -99,6 +101,10 @@ export function BookingExperience({ slots }: BookingExperienceProps) {
     observer.observe(summary);
     return () => observer.disconnect();
   }, []);
+
+  useEffect(() => {
+    if (step === "details") formSectionRef.current?.scrollIntoView({ block: "start" });
+  }, [step]);
 
   function toggle(id: string) {
     setSelected((current) => {
@@ -155,15 +161,8 @@ export function BookingExperience({ slots }: BookingExperienceProps) {
   }
 
   return (
+    <SiteShell label="Book">
     <main className="booking-shell flow-mama-booking">
-      <header className="booking-header">
-        <a className="back-link" href="/">
-          <ArrowLeft aria-hidden="true" size={17} />
-          Back to Flow Mama
-        </a>
-        <img src="/images/logo.svg" alt="Flow Mama" className="booking-logo" />
-        <span className="secure-note"><LockKeyhole aria-hidden="true" size={15} /> Secure booking</span>
-      </header>
 
       <div className="booking-intro">
         <p className="booking-eyebrow">Mondays · Northfields</p>
@@ -192,7 +191,7 @@ export function BookingExperience({ slots }: BookingExperienceProps) {
       </div>
 
       <div className="booking-layout">
-        <section aria-labelledby={step === "dates" ? "dates-heading" : "details-heading"}>
+        <section ref={formSectionRef} aria-labelledby={step === "dates" ? "dates-heading" : "details-heading"}>
           {step === "dates" ? (
             <>
               <div className="section-heading-row">
@@ -378,5 +377,6 @@ export function BookingExperience({ slots }: BookingExperienceProps) {
         </button>
       )}
     </main>
+    </SiteShell>
   );
 }

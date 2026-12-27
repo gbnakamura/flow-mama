@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Gabarito, Hanken_Grotesk, Newsreader } from "next/font/google";
 import { SiteAnalytics } from "@/components/site-analytics";
 import "./globals.css";
+import "./site-pages.css";
 
 const gabarito = Gabarito({ subsets: ["latin"], variable: "--font-gabarito", display: "swap" });
 const hanken = Hanken_Grotesk({ subsets: ["latin"], variable: "--font-hanken", display: "swap" });

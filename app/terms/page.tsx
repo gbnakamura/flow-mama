@@ -1,12 +1,13 @@
 import type { Metadata } from "next";
 import { ArrowLeft } from "lucide-react";
+import { SiteShell } from "@/components/site-shell";
 
 export const metadata: Metadata = { title: "Terms & Conditions" };
 
 export default function TermsPage() {
   return (
+    <SiteShell label="Terms">
     <main className="legal-page">
-      <img src="/images/logo.svg" alt="Flow Mama" className="booking-logo" />
       <p className="booking-eyebrow">Booking information</p>
       <h1>Terms &amp; Conditions of Service</h1>
       <p>Please read these Terms and Conditions carefully before booking a session with Flow Mama. By booking a session, you agree to be bound by these terms.</p>
@@ -46,5 +47,6 @@ export default function TermsPage() {
 
       <a className="back-link" href="/book"><ArrowLeft aria-hidden="true" size={17} /> Back to booking</a>
     </main>
+    </SiteShell>
   );
 }

@@ -39,6 +39,10 @@ This file records meaningful changes to the Flow Mama website and booking system
 - Rewrote the sentences that used long dashes so the writing reads less uniform.
 - Trimmed the footer: dropped the class day and times, which are already given in full further up, moved Instagram to its own icon, and removed the second Book a class button sitting just below the booking section.
 - Changed the spelled-out "forty-five" to "45 mins" throughout.
+- Redesigned the Book, Gift vouchers, Restore & Connect, Personal training, Terms and payment confirmation pages to match the new homepage, with the new wordmark and a shared header and footer.
+- On phones, the class dates now come before the cart, and continuing to your details takes you straight to the form.
+- Removed the minute-by-minute split from the Restore & Connect page because it did not fit the confirmed 7.30 to 9pm slot.
+- Changed the homepage C-section guidance to match the Terms: waiting 10 to 12 weeks and getting GP clearance is strongly advised.
 - Removed homepage claims that were not accurate or not confirmed: which class is busier, priority places for pack bookers, and how classes are adapted after a C-section. The two Monday classes now simply list their times.
 - Removed the line about which weeks classes run and how to book from the Classes section; the booking page lists the actual dates and the pricing section covers packs and drop-ins.
 - Reworked the Classes section so it explains what a class actually is. The two panels are now the two halves of the ninety minutes, movement and then coffee and chat, and the choice between the two Monday times sits below them as a separate, smaller decision.
