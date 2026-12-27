@@ -15,7 +15,7 @@ export function StayAndPlayExperience() {
           <div className="site-wrap">
             <p className="site-cap">Flow Mama evenings</p>
             <h1>Restore <em>&amp; Connect</em></h1>
-            <p className="evening-lede">A gentle evening to slow down, feel like yourself again, and connect with other mums. Yin yoga by candlelight, followed by time to talk with other local mums.</p>
+            <p className="evening-lede">A gentle evening to slow down, feel like yourself again, and connect with other mums. 70 minutes of yin yoga by candlelight, then 20 minutes to chat and chill with other local mums.</p>
             <ul className="evening-includes" aria-label="Included in the ticket price">
               <li>Warming snacks</li>
               <li>Unlimited herbal teas</li>
@@ -50,7 +50,7 @@ export function StayAndPlayExperience() {
             <p className="site-cap">You are welcome here</p>
             <h2>The first evening is <em>14 January.</em></h2>
             <dl className="evening-facts">
-              <div><dt>When</dt><dd>Thursday 14 January<small>7.30&ndash;9pm</small></dd></div>
+              <div><dt>When</dt><dd>Thursday 14 January<small>7.30&ndash;9pm (90 minutes)</small></dd></div>
               <div><dt>Where</dt><dd>Northfields Community Centre<small>W13 9SS</small></dd></div>
               <div><dt>Price</dt><dd>£20<small>Includes snacks, herbal teas and a glass of red wine</small></dd></div>
               <div><dt>Places</dt><dd>Up to 14</dd></div>
