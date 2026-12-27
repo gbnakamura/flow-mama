@@ -36,6 +36,8 @@ This file records meaningful changes to the Flow Mama website and booking system
 - Replaced the term and block wording with weekly classes and packs, and removed the out-of-date block dates.
 - Replaced the placeholder testimonials with three real ones, and removed the stand-in portraits that came with them.
 - Added a Restore & Connect section to the homepage, and put the confirmed date of Thursday 14 January on both it and the Restore & Connect page.
+- Rewrote the sentences that used long dashes so the writing reads less uniform.
+- Trimmed the footer: dropped the class day and times, which are already given in full further up, moved Instagram to its own icon, and removed the second Book a class button sitting just below the booking section.
 - Kept the testimonials and pricing in three columns down to a narrower screen, so they no longer drop to two-and-one on a small laptop.
 - Replaced the homepage photo gallery with the full Flow Mama film, with its captions and music, which plays when someone presses play. It stops just before the end card, which still carries the old logo.
 - Moved a class photograph up into the About section.

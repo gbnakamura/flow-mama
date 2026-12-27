@@ -34,7 +34,7 @@ export function GiftVoucherExperience({ cancelled }: { cancelled: boolean }) {
       <label>Recipient’s email<input name="recipientEmail" type="email" autoComplete="off" required maxLength={254} disabled={busy} /></label>
       <p className="gift-note">This is a gift voucher; no class dates are reserved at checkout.</p>
       {error && <p role="alert">{error}</p>}
-      <button className="status-button" disabled={busy} type="submit">{busy ? "Opening Stripe…" : `Continue to Stripe — £${giftPacks.find((pack) => pack.classes === classes)!.pricePence / 100}`}</button>
+      <button className="status-button" disabled={busy} type="submit">{busy ? "Opening Stripe…" : `Continue to Stripe · £${giftPacks.find((pack) => pack.classes === classes)!.pricePence / 100}`}</button>
       <p className="gift-note">Secure payment through Stripe. <a href="/terms">Read our terms</a>.</p>
     </form>
   </main>;

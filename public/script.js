@@ -1,4 +1,4 @@
-/* Flow Mama — homepage behaviour.
+/* Flow Mama: homepage behaviour.
    Header gains a shadow on scroll and loses its transparent state over the hero.
    The burger opens a full-screen menu. Footer year is filled in. */
 (function () {

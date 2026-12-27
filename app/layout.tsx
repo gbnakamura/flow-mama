@@ -10,7 +10,7 @@ const newsreader = Newsreader({ subsets: ["latin"], style: ["italic"], weight: [
 export const metadata: Metadata = {
   title: {
     default: "Flow Mama Northfields",
-    template: "%s — Flow Mama Northfields",
+    template: "%s · Flow Mama Northfields",
   },
   description:
     "Book Flow Mama mother and baby movement and social sessions in Northfields.",
