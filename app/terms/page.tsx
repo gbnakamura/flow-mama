@@ -27,7 +27,7 @@ export default function TermsPage() {
       <p>3.3. <strong>Property:</strong> Flow Mama cannot be held responsible for any damage or loss to personal property (including prams, clothing, or baby equipment) brought into the venue.</p>
 
       <h2>4. Booking, Payment, and Cancellations</h2>
-      <p>4.1. <strong>Booking:</strong> Your mat is only secured once full payment has been received via bank transfer.</p>
+      <p>4.1. <strong>Booking:</strong> Your mat is only secured once full payment has been received, either through Stripe on our website or by bank transfer arranged directly with Amber.</p>
       <p>4.2. <strong>Flow Mama Cancellations:</strong> In the unlikely event that we need to cancel a Session (e.g., due to instructor illness or venue closure), you will be notified as soon as possible and offered a session on a rescheduled date.</p>
 
       <h2>5. Limitation of Liability</h2>
