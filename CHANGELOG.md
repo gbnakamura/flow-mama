@@ -34,11 +34,12 @@ This file records meaningful changes to the Flow Mama website and booking system
 - Answered the practical questions: what to bring, buggy and car parking, the walk from the station, toddler ages, and crying babies.
 - Corrected the Early Flow finish time to 10:45, which the booking page and the homepage disagreed about.
 - Replaced the term and block wording with weekly classes and packs, and removed the out-of-date block dates.
-- Replaced the placeholder testimonials with three real ones, and removed the stand-in portraits that came with them.
+- Replaced the placeholder testimonials with three real ones. The portraits beside them are still stand-ins and must be replaced before going live.
 - Added a Restore & Connect section to the homepage, and put the confirmed date of Thursday 14 January on both it and the Restore & Connect page.
 - Rewrote the sentences that used long dashes so the writing reads less uniform.
 - Trimmed the footer: dropped the class day and times, which are already given in full further up, moved Instagram to its own icon, and removed the second Book a class button sitting just below the booking section.
 - Changed the spelled-out "forty-five" to "45 mins" throughout.
+- Removed homepage claims that were not accurate or not confirmed: which class is busier, priority places for pack bookers, and how classes are adapted after a C-section. The two Monday classes now simply list their times.
 - Removed the line about which weeks classes run and how to book from the Classes section; the booking page lists the actual dates and the pricing section covers packs and drop-ins.
 - Reworked the Classes section so it explains what a class actually is. The two panels are now the two halves of the ninety minutes, movement and then coffee and chat, and the choice between the two Monday times sits below them as a separate, smaller decision.
 - Kept the testimonials and pricing in three columns down to a narrower screen, so they no longer drop to two-and-one on a small laptop.
