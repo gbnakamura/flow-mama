@@ -34,8 +34,8 @@ export function StayAndPlayExperience() {
           <p className="summary-kicker">You are welcome here</p>
           <div className="restore-connect-mark"><span>Restore &amp; Connect</span></div>
           <ul className="selected-list">
-            <li className="restore-connect-event-date"><span>Amber will be hosting the first restore and connect evening in January, see below for more details.</span></li>
-            <li className="restore-connect-coming-soon"><span>Date and time information coming soon</span></li>
+            <li className="restore-connect-event-date"><span>The first Restore &amp; Connect evening is Thursday 14 January.</span></li>
+            <li><span>When:</span><small>Thursday 14 January, 7.30&ndash;9pm</small></li>
             <li><span>Location:</span><small>Northfields Community Centre</small></li>
             <li><span>Price:</span><small>£20</small></li>
           </ul>

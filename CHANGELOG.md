@@ -29,6 +29,13 @@ This file records meaningful changes to the Flow Mama website and booking system
 - Removed the line under the film saying how long it runs.
 - Made the "45 minutes of movement" line a little larger and less faint, on both the desktop strip and the scrolling version on phones.
 - Removed the photographs from the Classes and "Is this for me?" sections; both now lead straight from the heading into the content.
+- Wrote Amber's real biography, training and years teaching in place of the placeholders.
+- Answered the postnatal questions properly: when you can start, C-sections, pelvic floor, tummy separation, and how Amber checks in.
+- Answered the practical questions: what to bring, buggy and car parking, the walk from the station, toddler ages, and crying babies.
+- Corrected the Early Flow finish time to 10:45, which the booking page and the homepage disagreed about.
+- Replaced the term and block wording with weekly classes and packs, and removed the out-of-date block dates.
+- Replaced the placeholder testimonials with three real ones, and removed the stand-in portraits that came with them.
+- Added a Restore & Connect section to the homepage, and put the confirmed date of Thursday 14 January on both it and the Restore & Connect page.
 - Kept the testimonials and pricing in three columns down to a narrower screen, so they no longer drop to two-and-one on a small laptop.
 - Replaced the homepage photo gallery with the full Flow Mama film, with its captions and music, which plays when someone presses play. It stops just before the end card, which still carries the old logo.
 - Moved a class photograph up into the About section.

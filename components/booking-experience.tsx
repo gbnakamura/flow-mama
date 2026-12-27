@@ -166,7 +166,7 @@ export function BookingExperience({ slots }: BookingExperienceProps) {
       </header>
 
       <div className="booking-intro">
-        <p className="booking-eyebrow">Autumn term · Northfields</p>
+        <p className="booking-eyebrow">Mondays · Northfields</p>
         <h1>Choose the mornings<br /><em>that work for you.</em></h1>
         <p className="booking-lede">Select any mix of Early and Late Flow. Your price updates automatically as you add dates.</p>
         <div className="pricing-overview" aria-label="Price per class">
