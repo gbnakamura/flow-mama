@@ -32,7 +32,7 @@ This file records meaningful changes to the Flow Mama website and booking system
 - Wrote Amber's real biography, training and years teaching in place of the placeholders.
 - Answered the postnatal questions properly: when you can start, C-sections, pelvic floor, tummy separation, and how Amber checks in.
 - Answered the practical questions: what to bring, buggy and car parking, the walk from the station, toddler ages, and crying babies.
-- Corrected the Early Flow finish time to 10:45, which the booking page and the homepage disagreed about.
+- Confirmed the Early Flow time on the homepage as 09:20 to 10:50. Session times on the booking page come from the admin schedule and need checking there.
 - Replaced the term and block wording with weekly classes and packs, and removed the out-of-date block dates.
 - Replaced the placeholder testimonials with three real ones. The portraits beside them are still stand-ins and must be replaced before going live.
 - Added a Restore & Connect section to the homepage, and put the confirmed date of Thursday 14 January on both it and the Restore & Connect page.
