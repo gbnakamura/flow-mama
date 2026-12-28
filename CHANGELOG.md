@@ -18,6 +18,8 @@ This file records meaningful changes to the Flow Mama website and booking system
 
 ## Unreleased
 
+## 2026-12-28: Admin tidy and Classes intro
+
 ### Changed
 
 - Added a line under the Classes heading saying what is provided and who is welcome, replacing the small list at the bottom of the section.
