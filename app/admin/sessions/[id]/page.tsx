@@ -138,8 +138,8 @@ export default async function SessionDetailPage({ params, searchParams }: Sessio
       { id: "preview-1", name: "Preview customer", email: "mama@example.com", phone: "07123 456789", baby: "Mia, 5 months", payment: "Paid · £96.00", bookingSummary: "6 classes booked", bookingMode: null },
       { id: "preview-2", name: "Manual booking", email: "hello@example.com", phone: "07999 123456", baby: "Leo, 3 months", payment: "Cash", bookingSummary: "Manual booking", bookingMode: null },
     ]} otherSlots={[]} existingCustomers={[
-      { id: "preview-customer-1", label: "Anna Taylor — Mia — mama@example.com" },
-      { id: "preview-customer-2", label: "Sophie Green — Leo — 07999 123456" },
+      { id: "preview-customer-1", label: "Anna Taylor · Mia · mama@example.com" },
+      { id: "preview-customer-2", label: "Sophie Green · Leo · 07999 123456" },
     ]} message={message} />;
   }
 
@@ -211,7 +211,7 @@ export default async function SessionDetailPage({ params, searchParams }: Sessio
   });
   const otherSlots = (otherRows ?? []).filter((row) => row.booked_count < row.capacity).map((row) => {
     const rowVariant = Array.isArray(row.session_variants) ? row.session_variants[0] : row.session_variants;
-    return { id: row.id, label: `${rowVariant && "name" in rowVariant ? String(rowVariant.name) : "Flow Mama"} — ${dateFormatter.format(new Date(row.starts_at))}` };
+    return { id: row.id, label: `${rowVariant && "name" in rowVariant ? String(rowVariant.name) : "Flow Mama"} · ${dateFormatter.format(new Date(row.starts_at))}` };
   });
 
   const existingCustomers = (customerRows ?? []).map((customer) => ({
@@ -220,7 +220,7 @@ export default async function SessionDetailPage({ params, searchParams }: Sessio
       customer.full_name,
       customer.baby_name || null,
       customer.email || customer.phone || null,
-    ].filter(Boolean).join(" — "),
+    ].filter(Boolean).join(" · "),
   }));
 
   return <SessionView preview={false} slot={{ id: slot.id, startsAt: slot.starts_at, variantName: variant && "name" in variant ? String(variant.name) : "Flow Mama", capacity: slot.capacity, bookedCount: slot.booked_count, status: slot.status, programmeSlug, allowedBookingModes: (slot.allowed_booking_modes ?? []) as string[], bookingMode: slot.booking_mode ? String(slot.booking_mode) : null }} bookings={bookings} otherSlots={programmeSlug === "group-personal-training" ? [] : otherSlots} existingCustomers={existingCustomers} message={message} />;
@@ -247,7 +247,7 @@ function SessionView({ preview, slot, bookings, otherSlots, existingCustomers, m
         <h1>{slot.variantName}</h1>
         <p>{dateFormatter.format(new Date(slot.startsAt))} · {slot.bookedCount}/{slot.capacity} booked{slot.bookingMode ? ` · ${slot.bookingMode === "one_to_one" ? "1:1" : "Group"}` : ""} · <span className={slot.status === "cancelled" ? "admin-status-cancelled" : ""}>{slot.status}</span></p>
       </div>
-      {preview && <p className="admin-demo-note">Preview data — actions become available after Supabase is connected.</p>}
+      {preview && <p className="admin-demo-note">Preview data. Actions become available after Supabase is connected.</p>}
       {message.result && <p className="admin-success">Booking {message.result} successfully.</p>}
       {message.error && <p className="form-error">{
         message.error === "full" ? "That class is now full."

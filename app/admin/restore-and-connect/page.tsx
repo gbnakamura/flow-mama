@@ -82,7 +82,7 @@ export default async function RestoreConnectBookingsPage() {
                 <td>{interest.full_name}</td>
                 <td><a href={`mailto:${interest.email}`}>{interest.email}</a></td>
                 <td><a href={`tel:${interest.phone}`}>{interest.phone}</a></td>
-                <td className="restore-connect-admin-notes">{interest.notes || "—"}</td>
+                <td className="restore-connect-admin-notes">{interest.notes || "None"}</td>
                 <td>{bookedAtFormatter.format(new Date(interest.created_at))}</td>
               </tr>
             ))}
