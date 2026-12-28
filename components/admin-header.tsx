@@ -14,7 +14,7 @@ export function AdminHeader({ title, eyebrow = "Admin", active = "overview", pro
   return (
     <>
       <header className="admin-header">
-        <a href={`/admin${programmeQuery}`} aria-label="Flow Mama admin home"><img src="/images/logo.svg" alt="Flow Mama" /></a>
+        <a href={`/admin${programmeQuery}`} aria-label="Flow Mama admin home"><img src="/brand/flowmama-horizontal-coral.svg" alt="Flow Mama" /></a>
         <form action={signOutAdmin}><button type="submit">Sign out</button></form>
       </header>
       <AdminNavigation active={active} programme={programme} />

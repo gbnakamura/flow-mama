@@ -12,6 +12,10 @@ This block is written and re-added by `next dev` — verify at `node_modules/nex
 
 Before every push that changes the Flow Mama site, booking flow, admin tools, customer communications, integrations, or deployment configuration, update `CHANGELOG.md` with a concise, user-facing summary under `Unreleased`. When changes are deployed to the live website, move the relevant entries into a dated release section. Never include secrets or private configuration values in the changelog.
 
+## Brand
+
+Before changing how anything looks or reads for customers (pages, emails, images, copy), read `.agents/skills/flow-mama-brand/SKILL.md` and follow it. It holds the logo files, colours, fonts, voice and rules.
+
 ## Everyday editing and releases
 
 - The site owner may use plain English and may not know Git or terminal commands. Perform routine setup, start preview, explain results simply, and provide the address to inspect.

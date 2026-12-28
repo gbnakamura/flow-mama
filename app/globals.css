@@ -319,7 +319,7 @@ a { color: inherit; }
   text-align: center;
 }
 
-.status-logo { width: auto; height: 66px; margin-bottom: 45px; }
+.status-logo { width: 190px; height: auto; margin-bottom: 45px; }
 .status-icon { width: 70px; height: 70px; margin-bottom: 24px; display: grid; place-items: center; border-radius: 50%; background: var(--sage); color: white; }
 .status-page h1 { margin: 0; font-family: var(--display); font-size: clamp(2.6rem, 7vw, 4.7rem); line-height: 1; letter-spacing: -0.04em; }
 .status-page h1 em { color: var(--coral-deep); }
@@ -352,7 +352,7 @@ a { color: inherit; }
 
 .admin-shell { position: relative; min-height: 100vh; padding: 28px clamp(18px, 4vw, 56px) 80px; background: #f6f2e9; }
 .admin-header { max-width: 1240px; margin: 0 auto 22px; display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 22px; }
-.admin-header img { width: auto; height: 58px; }
+.admin-header img { width: 140px; height: auto; }
 .admin-header button { padding: 9px 15px; border: 1px solid var(--line); border-radius: 999px; background: transparent; cursor: pointer; }
 .admin-header > a { display: inline-flex; }
 .admin-nav { max-width: 1240px; margin: 0 auto 22px; padding-bottom: 14px; border-bottom: 1px solid var(--line); }

@@ -18,6 +18,20 @@ This file records meaningful changes to the Flow Mama website and booking system
 
 ## Unreleased
 
+## 2026-12-28: New brand on share images, icons and emails
+
+### Added
+
+- Added a designed picture for shared links, with the new wordmark, headline and a class photo. It now shows for the homepage and the booking, gift voucher, personal training and Restore & Connect pages.
+- Added the Flow Mama brand guide and logo files to the project, so AI helpers such as Codex and Claude follow them.
+
+### Changed
+
+- Replaced the old heart icon with the "m" from the new wordmark in browser tabs, and the full new logo on phone home screens.
+- Restyled booking emails with the new logo, colours and lettering. The logo is now an ordinary image that more email apps can show.
+- Put the new logo in the admin area.
+- Gave the class film a new ending with the new logo.
+
 ## 2026-12-28: New look for the whole site
 
 ### Added
