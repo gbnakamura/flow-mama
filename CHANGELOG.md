@@ -18,6 +18,10 @@ This file records meaningful changes to the Flow Mama website and booking system
 
 ## Unreleased
 
+### Changed
+
+- Replaced the Restore & Connect interest form with £20 ticket bookings through Stripe. The admin dashboard shows paid bookings and keeps previous interest registrations.
+
 ## 2026-12-28: Admin tidy and Classes intro
 
 ### Changed
