@@ -102,11 +102,11 @@ details.faq .ans{padding-bottom:22px;font-size:16px;line-height:1.68;color:#5a55
 .sheet{position:fixed;inset:0;z-index:70;background:#2b2a25;color:#fcf7ed;display:flex;flex-direction:column;padding:22px clamp(24px,7vw,48px) 36px;overflow-y:auto;opacity:0;visibility:hidden;transition:opacity .34s ease,visibility .34s ease}
 .sheet.open{opacity:1;visibility:visible}
 .sheet .top{display:flex;align-items:center;justify-content:space-between;min-height:44px}
-.sheet .x{width:44px;height:44px;display:inline-flex;align-items:center;justify-content:center;background:none;border:0;color:#fcf7ed;cursor:pointer;border-radius:50%;transition:background-color .2s ease}
+.sheet .x{margin-right:-16px;width:44px;height:44px;display:inline-flex;align-items:center;justify-content:center;background:none;border:0;color:#fcf7ed;cursor:pointer;border-radius:50%;transition:background-color .2s ease}
 .sheet .x:hover{background:rgba(252,247,237,.12)}
 .sheet .x:focus-visible{outline:2px solid #ed8a7b;outline-offset:2px}
 .sheet nav{display:flex;flex-direction:column;margin-top:auto;margin-bottom:auto;gap:2px}
-.sheet nav a{font-family:'Gabarito',sans-serif;font-size:clamp(32px,9vw,46px);font-weight:600;letter-spacing:-0.02em;color:#fcf7ed;text-decoration:none;padding:9px 0;opacity:0;transform:translateY(16px);transition:opacity .45s ease,transform .45s cubic-bezier(.2,.7,.2,1),color .18s ease}
+.sheet nav a{font-family:'Gabarito',sans-serif;font-size:clamp(30px,8.4vw,44px);line-height:1.2;font-weight:600;letter-spacing:-0.02em;color:#fcf7ed;text-decoration:none;padding:7px 0;opacity:0;transform:translateY(16px);transition:opacity .45s ease,transform .45s cubic-bezier(.2,.7,.2,1),color .18s ease}
 .sheet.open nav a{opacity:1;transform:none}
 .sheet.open nav a:nth-child(1){transition-delay:.05s}
 .sheet.open nav a:nth-child(2){transition-delay:.10s}
@@ -114,14 +114,17 @@ details.faq .ans{padding-bottom:22px;font-size:16px;line-height:1.68;color:#5a55
 .sheet.open nav a:nth-child(4){transition-delay:.20s}
 .sheet.open nav a:nth-child(5){transition-delay:.25s}
 .sheet.open nav a:nth-child(6){transition-delay:.30s}
-.sheetmore{margin-top:16px;padding-top:14px;border-top:1px solid rgba(252,247,237,.18);display:flex;flex-direction:column}
-.sheet nav .sheetmore a{font-size:22px;letter-spacing:-0.01em;padding:7px 0;min-height:44px;display:flex;align-items:center;transition-delay:.34s}
+.sheetmore{margin-top:20px;padding-top:20px;border-top:1px solid rgba(252,247,237,.18);display:flex;flex-direction:column}
+.sheetmore p{margin:0 0 4px;font-size:13px;font-weight:600;color:rgba(252,247,237,.62)}
+.sheet nav .sheetmore a{font-size:20px;letter-spacing:-0.01em;padding:0;min-height:40px;display:flex;align-items:center;transition-delay:.34s}
 .sheet nav a:hover{color:#ed8a7b}
 .sheet nav a:focus-visible{outline:2px solid #ed8a7b;outline-offset:4px;border-radius:6px}
-.sheet .foot{display:flex;flex-direction:column;gap:16px;opacity:0;transition:opacity .4s ease .34s}
+.sheet .foot{display:flex;align-items:center;gap:10px;opacity:0;transition:opacity .4s ease .34s}
 .sheet.open .foot{opacity:1}
-.sheet .foot a.mail{color:rgba(252,247,237,.78);font-size:15px;text-decoration:none}
-.sheet .foot a.mail:hover{color:#fcf7ed}
+.sheet .foot .btn{flex:1;text-align:center;white-space:nowrap;padding-inline:12px}
+.sheet .ico{box-sizing:border-box;flex:0 0 auto;width:50px;height:50px;display:inline-flex;align-items:center;justify-content:center;border:1px solid rgba(252,247,237,.28);border-radius:50%;color:#fcf7ed;transition:background-color .2s ease,border-color .2s ease}
+.sheet .ico:hover{background:rgba(252,247,237,.12);border-color:rgba(252,247,237,.5)}
+.sheet .ico:focus-visible{outline:2px solid #ed8a7b;outline-offset:3px}
 /* equation: one line on desktop, a ticker on phones */
 .tickwrap{display:none}
 @media (max-width:900px){
@@ -191,10 +194,15 @@ body.menu-open{overflow:hidden}
 @media (max-width:760px){.g3.voices{grid-template-columns:minmax(0,1fr)}}
 
 /* short phones: tighten the menu so every link fits */
-@media (max-width:900px) and (max-height:800px){
+@media (max-width:900px) and (max-height:760px){
   .sheet{padding-bottom:22px}
-  .sheet nav a{font-size:28px;padding:5px 0}
-  .sheet nav .sheetmore a{font-size:19px;padding:2px 0}
-  .sheetmore{margin-top:10px;padding-top:8px}
-  .sheet .foot{gap:10px;margin-top:12px}
+  .sheet nav a{font-size:27px;padding:5px 0}
+  .sheetmore{margin-top:12px;padding-top:12px}
+  .sheet nav .sheetmore a{font-size:18px}
+  .sheet .foot{margin-top:12px}
+}
+/* smallest phones: the menu scrolls, so keep clear space around the list */
+@media (max-width:900px) and (max-height:600px){
+  .sheet nav{margin-block:14px 6px}
+  .sheet nav a{font-size:24px;padding:4px 0}
 }
