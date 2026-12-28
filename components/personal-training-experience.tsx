@@ -1,7 +1,8 @@
 "use client";
 
-import { FormEvent, useMemo, useState } from "react";
-import { ArrowLeft, Check, LoaderCircle, LockKeyhole } from "lucide-react";
+import { FormEvent, useMemo, useState, useEffect, useRef } from "react";
+import { ArrowLeft, Check, LoaderCircle } from "lucide-react";
+import { SiteShell } from "@/components/site-shell";
 import type { PersonalTrainingAvailabilitySlot, PersonalTrainingBookingMode } from "@/lib/types";
 
 type Props = { slots: PersonalTrainingAvailabilitySlot[] };
@@ -48,6 +49,12 @@ export function PersonalTrainingExperience({ slots }: Props) {
     });
   }
 
+  const formSectionRef = useRef<HTMLElement>(null);
+
+  useEffect(() => {
+    if (step === "details") formSectionRef.current?.scrollIntoView({ block: "start" });
+  }, [step]);
+
   async function submit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
     setError(null);
@@ -72,12 +79,8 @@ export function PersonalTrainingExperience({ slots }: Props) {
   }
 
   return (
+    <SiteShell label="Personal training">
     <main className="booking-shell personal-training-booking">
-      <header className="booking-header">
-        <a className="back-link" href="/"><ArrowLeft aria-hidden="true" size={17} />Back to Flow Mama</a>
-        <img src="/images/logo.svg" alt="Flow Mama" className="booking-logo" />
-        <span className="secure-note"><LockKeyhole aria-hidden="true" size={15} /> Secure booking</span>
-      </header>
 
       <div className="booking-intro personal-training-intro">
         <p className="booking-eyebrow">Personal training · Northfields</p>
@@ -90,7 +93,7 @@ export function PersonalTrainingExperience({ slots }: Props) {
       </div>
 
       <div className="booking-layout">
-        <section aria-labelledby={step === "dates" ? "dates-heading" : "details-heading"}>
+        <section ref={formSectionRef} aria-labelledby={step === "dates" ? "dates-heading" : "details-heading"}>
           {step === "dates" ? <>
             <div className="section-heading-row"><div><p className="step-label">Step 1 of 2</p><h2 id="dates-heading">Select your sessions</h2></div></div>
             {sessions.length ? <div className="session-list pt-session-list">{sessions.map((session) => {
@@ -130,5 +133,6 @@ export function PersonalTrainingExperience({ slots }: Props) {
         </aside>
       </div>
     </main>
+    </SiteShell>
   );
 }

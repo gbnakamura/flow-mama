@@ -18,9 +18,53 @@ This file records meaningful changes to the Flow Mama website and booking system
 
 ## Unreleased
 
+## 2026-12-28: New look for the whole site
+
 ### Added
 
+- Added the new Flow Mama wordmark in horizontal, stacked and profile versions, in every brand colour, ready to use across the website.
 - Added a MacBook setup guide, a demo preview launcher and plain-English instructions for editing and publishing the website.
+
+### Changed
+
+- Removed the line in the About section comparing Flow Mama with other postnatal classes.
+- Tidied the phone menu: email and Instagram are now icons beside the Book a class button, the extra pages sit under a small heading, and spacing and alignment are more even.
+- Added Personal training, Restore & Connect and Gift vouchers to the homepage menu: under "Classes & more" on larger screens, and as their own links in the phone menu. Personal training is now in the footer too.
+- Reworded the film section so it invites people to watch rather than describing photographs.
+- Removed the line under the film saying how long it runs.
+- Made the "45 minutes of movement" line a little larger and less faint, on both the desktop strip and the scrolling version on phones.
+- Removed the photographs from the Classes and "Is this for me?" sections; both now lead straight from the heading into the content.
+- Wrote Amber's real biography, training and years teaching in place of the placeholders.
+- Answered the postnatal questions properly: when you can start, C-sections, pelvic floor, tummy separation, and how Amber checks in.
+- Answered the practical questions: what to bring, buggy and car parking, the walk from the station, toddler ages, and crying babies.
+- Confirmed the Early Flow time on the homepage as 09:20 to 10:50.
+- Replaced the term and block wording with weekly classes and packs, and removed the out-of-date block dates.
+- Replaced the placeholder testimonials with three real ones, shown with initials until there are real photos.
+- Fixed the picture shown when the homepage link is shared.
+- Added a Restore & Connect section to the homepage, and put the confirmed date of Thursday 14 January on both it and the Restore & Connect page.
+- Rewrote the sentences that used long dashes so the writing reads less uniform.
+- Trimmed the footer: dropped the class day and times, which are already given in full further up, moved Instagram to its own icon, and removed the second Book a class button sitting just below the booking section.
+- Changed the spelled-out "forty-five" to "45 mins" throughout.
+- Redesigned the Book, Gift vouchers, Restore & Connect, Personal training, Terms and payment confirmation pages to match the new homepage, with the new wordmark and a shared header and footer.
+- On phones, the class dates now come before the cart, and continuing to your details takes you straight to the form.
+- Corrected the Restore & Connect evening to 90 minutes: 70 of yin yoga and 20 to chat and chill.
+- Removed the unanswered "What happens if I miss a class?" question from the homepage FAQs.
+- Updated the Terms to say classes can be paid for through Stripe on the website or by bank transfer arranged with Amber.
+- Moved the Restore & Connect confirmation page, ticket checkout message and admin page to Thursday 14 January, 7.30 to 9pm. Ticket sales remain off.
+- Updated the live schedule on 28 December: Early Flow classes from 4 January now finish at 10:50, and the stored Restore & Connect date is Thursday 14 January at 7.30pm.
+- Put the three testimonials back into three equal tiles in a row.
+- Set the C-section guidance to eight weeks with GP clearance on both the homepage and the Terms, which previously advised 10 to 12 weeks.
+- Removed homepage claims that were not accurate or not confirmed: which class is busier, priority places for pack bookers, and how classes are adapted after a C-section. The two Monday classes now simply list their times.
+- Removed the line about which weeks classes run and how to book from the Classes section; the booking page lists the actual dates and the pricing section covers packs and drop-ins.
+- Reworked the Classes section so it explains what a class actually is. The two panels are now the two halves of the ninety minutes, movement and then coffee and chat, and the choice between the two Monday times sits below them as a separate, smaller decision.
+- Kept the testimonials and pricing in three columns down to a narrower screen, so they no longer drop to two-and-one on a small laptop.
+- Replaced the homepage photo gallery with the full Flow Mama film, with its captions and music, which plays when someone presses play. It stops just before the end card, which still carries the old logo.
+- Moved a class photograph up into the About section.
+- Made the homepage video fill most of the screen on phones instead of stopping short.
+- Rebuilt the homepage with the new design: video hero, a clearer class section, new photography of the group and the coffee half of the session, real pictures with the testimonials, and a full-screen menu on phones.
+- Changed the website typefaces to Gabarito for headings and buttons, Hanken Grotesk for body text, and Newsreader italic for short accent phrases.
+- Replaced the old logo in the homepage header, footer and gift voucher panel with the new wordmark.
+- Tidied the colour settings so the whole site, including the booking and voucher pages, uses one agreed set of brand colours.
 
 ### Added
 

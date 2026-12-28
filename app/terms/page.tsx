@@ -1,12 +1,13 @@
 import type { Metadata } from "next";
 import { ArrowLeft } from "lucide-react";
+import { SiteShell } from "@/components/site-shell";
 
 export const metadata: Metadata = { title: "Terms & Conditions" };
 
 export default function TermsPage() {
   return (
+    <SiteShell label="Terms">
     <main className="legal-page">
-      <img src="/images/logo.svg" alt="Flow Mama" className="booking-logo" />
       <p className="booking-eyebrow">Booking information</p>
       <h1>Terms &amp; Conditions of Service</h1>
       <p>Please read these Terms and Conditions carefully before booking a session with Flow Mama. By booking a session, you agree to be bound by these terms.</p>
@@ -16,7 +17,7 @@ export default function TermsPage() {
       <p>1.2. Flow Mama operates within England and Wales, and these terms are governed by the laws of this jurisdiction.</p>
 
       <h2>2. Medical Clearance &amp; Health Safety</h2>
-      <p>2.1. <strong>The Six-Week Sign-Off:</strong> Postnatal recovery is our priority. By booking a session, you explicitly agree and confirm that you are at least six (6) weeks postpartum and have received explicit clearance from your GP or a qualified medical professional to resume physical exercise. (If you have had a Caesarean section, we strongly advise waiting 10–12 weeks and requiring specific GP clearance).</p>
+      <p>2.1. <strong>The Six-Week Sign-Off:</strong> Postnatal recovery is our priority. By booking a session, you explicitly agree and confirm that you are at least six (6) weeks postpartum and have received explicit clearance from your GP or a qualified medical professional to resume physical exercise. (If you have had a Caesarean section, you must be at least eight (8) weeks postpartum and have specific GP clearance).</p>
       <p>2.2. <strong>Health Screening (PAR-Q):</strong> You must complete our digital Physical Activity Readiness Questionnaire (PAR-Q) prior to attending your first Session. If your health circumstances change at any point, it is your responsibility to inform the instructor immediately.</p>
       <p>2.3. <strong>Self-Monitoring:</strong> Flow Mama provides guided postnatal movement. However, you remain solely responsible for your own safety and wellbeing during the Session. You agree to listen to your body, move at your own pace, and stop any exercise that causes pain, dizziness, or discomfort.</p>
 
@@ -26,7 +27,7 @@ export default function TermsPage() {
       <p>3.3. <strong>Property:</strong> Flow Mama cannot be held responsible for any damage or loss to personal property (including prams, clothing, or baby equipment) brought into the venue.</p>
 
       <h2>4. Booking, Payment, and Cancellations</h2>
-      <p>4.1. <strong>Booking:</strong> Your mat is only secured once full payment has been received via bank transfer.</p>
+      <p>4.1. <strong>Booking:</strong> Your mat is only secured once full payment has been received, either through Stripe on our website or by bank transfer arranged directly with Amber.</p>
       <p>4.2. <strong>Flow Mama Cancellations:</strong> In the unlikely event that we need to cancel a Session (e.g., due to instructor illness or venue closure), you will be notified as soon as possible and offered a session on a rescheduled date.</p>
 
       <h2>5. Limitation of Liability</h2>
@@ -46,5 +47,6 @@ export default function TermsPage() {
 
       <a className="back-link" href="/book"><ArrowLeft aria-hidden="true" size={17} /> Back to booking</a>
     </main>
+    </SiteShell>
   );
 }

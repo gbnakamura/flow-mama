@@ -67,7 +67,7 @@ export default async function RestoreConnectBookingsPage() {
   return (
     <main className="admin-shell">
       <AdminHeader title="Restore & Connect bookings" eyebrow="Events" active="restore-connect" />
-      <p>Date and time information coming soon.</p>
+      <p>Thursday 14 January 2027, 7.30–9pm.</p>
       {admin.preview && <p className="admin-demo-note">Preview mode · interest registrations appear here after the database updates are applied and connected.</p>}
 
       <section className="admin-panel">
