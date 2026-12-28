@@ -25,6 +25,7 @@ This file records meaningful changes to the Flow Mama website and booking system
 
 ### Changed
 
+- Removed the line in the About section comparing Flow Mama with other postnatal classes.
 - Tidied the phone menu: email and Instagram are now icons beside the Book a class button, the extra pages sit under a small heading, and spacing and alignment are more even.
 - Added Personal training, Restore & Connect and Gift vouchers to the homepage menu: under "Classes & more" on larger screens, and as their own links in the phone menu. Personal training is now in the footer too.
 - Reworded the film section so it invites people to watch rather than describing photographs.
