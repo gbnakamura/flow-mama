@@ -1,6 +1,7 @@
 import { NextResponse } from "next/server";
 import type Stripe from "stripe";
 import { sendBookingConfirmation, sendCapacityUnavailableNotice, sendPersonalTrainingConfirmation } from "@/lib/email";
+import { restoreConnectEvent } from "@/lib/restore-connect";
 import { getStripe } from "@/lib/stripe";
 import { createSupabaseAdmin } from "@/lib/supabase/admin";
 
@@ -75,7 +76,7 @@ async function fulfilCheckout(session: Stripe.Checkout.Session, eventId: string)
     await fulfilGiftVoucher(session);
     return;
   }
-  if (session.metadata?.restore_connect_event === "restore-connect-2027-01-15") {
+  if (session.metadata?.restore_connect_event === restoreConnectEvent.slug) {
     await fulfilRestoreConnectBooking(session);
     return;
   }
@@ -193,12 +194,12 @@ async function recordRefund(charge: Stripe.Charge) {
 async function fulfilRestoreConnectBooking(session: Stripe.Checkout.Session) {
   const bookingId = session.metadata?.restore_connect_booking_id;
   if (session.payment_status !== "paid") throw new Error("Restore & Connect payment is not complete.");
-  if (session.currency !== "gbp" || session.amount_total !== 2000) {
+  if (session.currency !== "gbp" || session.amount_total !== restoreConnectEvent.pricePence) {
     throw new Error("Restore & Connect payment amount does not match the ticket price.");
   }
 
   const details = session.customer_details;
-  const fullName = (details?.individual_name || details?.name || "").trim();
+  const fullName = (details?.individual_name || session.collected_information?.individual_name || details?.name || "").trim();
   const email = (details?.email || session.customer_email || "").trim().toLowerCase();
   const phone = (details?.phone || "").trim();
   const paymentIntentId = typeof session.payment_intent === "string"
@@ -212,6 +213,7 @@ async function fulfilRestoreConnectBooking(session: Stripe.Checkout.Session) {
   const { data: booking, error: lookupError } = await supabase.from("restore_connect_bookings")
     .select("id,status,stripe_checkout_session_id")
     .eq("id", bookingId)
+    .eq("event_slug", restoreConnectEvent.slug)
     .single();
   if (lookupError || !booking) throw new Error("Restore & Connect reservation was not found.");
   if (booking.status !== "checkout_pending") return;

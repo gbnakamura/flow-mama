@@ -1,5 +1,6 @@
-import { RestoreConnectInterestForm } from "@/components/restore-connect-interest-form";
+import { RestoreConnectBookingButton } from "@/components/restore-connect-booking-button";
 import { SiteShell } from "@/components/site-shell";
+import { restoreConnectEvent, restoreConnectPrice } from "@/lib/restore-connect";
 
 const reasons = [
   { title: "A slower pace", text: "Step out of the rush and give yourself permission to pause." },
@@ -7,7 +8,7 @@ const reasons = [
   { title: "Real connection", text: "Share the little and big things with people who understand the season you are in." },
 ];
 
-export function StayAndPlayExperience() {
+export function StayAndPlayExperience({ checkoutCancelled }: { checkoutCancelled: boolean }) {
   return (
     <SiteShell label="Evenings">
       <main className="evening-page">
@@ -21,7 +22,7 @@ export function StayAndPlayExperience() {
               <li>Unlimited herbal teas</li>
               <li>A glass of red wine</li>
             </ul>
-            <a className="site-button" href="#register">Register your interest</a>
+            <a className="site-button" href="#register">See details and book</a>
           </div>
         </section>
 
@@ -52,13 +53,14 @@ export function StayAndPlayExperience() {
             <dl className="evening-facts">
               <div><dt>When</dt><dd>Thursday 14 January<small>7.30&ndash;9pm (90 minutes)</small></dd></div>
               <div><dt>Where</dt><dd>Northfields Community Centre<small>W13 9SS</small></dd></div>
-              <div><dt>Price</dt><dd>£20<small>Includes snacks, herbal teas and a glass of red wine</small></dd></div>
-              <div><dt>Places</dt><dd>Up to 14</dd></div>
+              <div><dt>Price</dt><dd>{restoreConnectPrice}<small>Includes snacks, herbal teas and a glass of red wine</small></dd></div>
+              <div><dt>Places</dt><dd>Up to {restoreConnectEvent.capacity}</dd></div>
             </dl>
           </div>
-          <div className="evening-form-card">
-            <RestoreConnectInterestForm />
-            <p className="confirmation-note">Registering your interest does not reserve a place or require payment.</p>
+          <div className="evening-booking-card">
+            {checkoutCancelled && <p role="status">You left Stripe Checkout. You can try booking again below.</p>}
+            <RestoreConnectBookingButton />
+            <p>Pay securely with Stripe.</p>
           </div>
         </section>
       </main>

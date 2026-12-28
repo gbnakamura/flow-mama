@@ -68,12 +68,10 @@
 .site-page select, .site-page textarea { font-family: inherit; }
 .site-page .age-field { gap: 0; }
 .site-page .age-field legend { margin-bottom: 7px; }
-.site-page .restore-connect-interest { position: relative; }
-.site-page .restore-connect-interest .restore-connect-honeypot:not([type="checkbox"]) { width: 1px; min-height: 0; height: 1px; padding: 0; border: 0; }
-.site-page .details-form > label, .site-page .form-pair label, .site-page .age-field, .site-page .restore-connect-interest > label { color: var(--ink); font-size: 15px; font-weight: 600; }
-.site-page .details-form input:not([type="checkbox"]):not([type="radio"]), .site-page .details-form select, .site-page .restore-connect-interest input:not([type="checkbox"]), .site-page .restore-connect-interest textarea { min-height: 52px; padding: 12px 15px; border: 1.5px solid #cfc7b8; border-radius: 12px; background: #fff; color: var(--ink); font-size: 16px; font-weight: 400; }
-.site-page .details-form input:not([type="checkbox"]):not([type="radio"]):focus, .site-page .details-form select:focus, .site-page .restore-connect-interest input:not([type="checkbox"]):focus, .site-page .restore-connect-interest textarea:focus { outline: none; border-color: var(--coral-deep); box-shadow: 0 0 0 3px rgba(199, 92, 72, .16); }
-.site-page .details-form .consent-row, .site-page .restore-connect-interest > .restore-connect-consent { color: var(--ink-soft); font-size: 14px !important; font-weight: 400; line-height: 1.55; }
+.site-page .details-form > label, .site-page .form-pair label, .site-page .age-field { color: var(--ink); font-size: 15px; font-weight: 600; }
+.site-page .details-form input:not([type="checkbox"]):not([type="radio"]), .site-page .details-form select { min-height: 52px; padding: 12px 15px; border: 1.5px solid #cfc7b8; border-radius: 12px; background: #fff; color: var(--ink); font-size: 16px; font-weight: 400; }
+.site-page .details-form input:not([type="checkbox"]):not([type="radio"]):focus, .site-page .details-form select:focus { outline: none; border-color: var(--coral-deep); box-shadow: 0 0 0 3px rgba(199, 92, 72, .16); }
+.site-page .details-form .consent-row { color: var(--ink-soft); font-size: 14px !important; font-weight: 400; line-height: 1.55; }
 .site-page .confirmation-note.dark { font-size: 14px; }
 
 /* Gift vouchers */
@@ -122,12 +120,9 @@
 .evening-facts dt { color: var(--ink-soft); font-size: 15px; }
 .evening-facts dd { margin: 0; font-weight: 600; }
 .evening-facts small { margin-top: 2px; display: block; color: var(--ink-soft); font-size: 15px; font-weight: 400; }
-.evening-form-card { padding: clamp(24px, 3vw, 38px); border: 1.5px solid var(--line); border-radius: 28px; }
-.site-page .restore-connect-interest { margin: 0; gap: 18px; }
-.site-page .restore-connect-interest h2 { margin: 0; color: var(--ink); font-size: 1.6rem; }
-.site-page .restore-connect-interest > p:not([role]) { color: var(--ink-soft); font-size: 15px; }
-.site-page .restore-connect-interest > label span { color: var(--ink-soft); }
-.evening-form-card .confirmation-note { color: var(--ink-soft); font-size: 14px; }
+.evening-booking-card { display: grid; justify-items: start; gap: 14px; padding: clamp(24px, 3vw, 38px); border: 1.5px solid var(--line); border-radius: 28px; }
+.evening-booking-card > p:not(.form-error) { margin: 0; color: var(--ink-soft); font-size: 14px; }
+.evening-booking-card .site-button:disabled { opacity: .65; cursor: wait; transform: none; box-shadow: none; }
 
 /* Confirmation and terms */
 .site-page .status-page { min-height: 0; padding-block: clamp(72px, 11vw, 150px); background: var(--cream); }
