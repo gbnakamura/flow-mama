@@ -18,6 +18,10 @@ This file records meaningful changes to the Flow Mama website and booking system
 
 ## Unreleased
 
+### Added
+
+- Added a designed picture for shared links, with the new wordmark, headline and a class photo. It now shows for the homepage and the booking, gift voucher, personal training and Restore & Connect pages.
+
 ## 2026-12-28: New look for the whole site
 
 ### Added

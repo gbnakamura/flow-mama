@@ -9,12 +9,27 @@ const hanken = Hanken_Grotesk({ subsets: ["latin"], variable: "--font-hanken", d
 const newsreader = Newsreader({ subsets: ["latin"], style: ["italic"], weight: ["300", "400"], variable: "--font-newsreader", display: "swap" });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://www.flowmamanorthfields.com"),
   title: {
     default: "Flow Mama Northfields",
     template: "%s · Flow Mama Northfields",
   },
   description:
     "Book Flow Mama mother and baby movement and social sessions in Northfields.",
+  openGraph: {
+    type: "website",
+    siteName: "Flow Mama Northfields",
+    locale: "en_GB",
+    images: [
+      {
+        url: "/brand/flowmama-share-image.jpg",
+        width: 1200,
+        height: 630,
+        alt: "Flow Mama: a morning that feels like yours again. Mother & baby fitness classes in Northfields, W13",
+      },
+    ],
+  },
+  twitter: { card: "summary_large_image", images: ["/brand/flowmama-share-image.jpg"] },
   manifest: "/site.webmanifest",
   icons: {
     icon: [
