@@ -17,7 +17,7 @@ export default function TermsPage() {
       <p>1.2. Flow Mama operates within England and Wales, and these terms are governed by the laws of this jurisdiction.</p>
 
       <h2>2. Medical Clearance &amp; Health Safety</h2>
-      <p>2.1. <strong>The Six-Week Sign-Off:</strong> Postnatal recovery is our priority. By booking a session, you explicitly agree and confirm that you are at least six (6) weeks postpartum and have received explicit clearance from your GP or a qualified medical professional to resume physical exercise. (If you have had a Caesarean section, we strongly advise waiting 10–12 weeks and requiring specific GP clearance).</p>
+      <p>2.1. <strong>The Six-Week Sign-Off:</strong> Postnatal recovery is our priority. By booking a session, you explicitly agree and confirm that you are at least six (6) weeks postpartum and have received explicit clearance from your GP or a qualified medical professional to resume physical exercise. (If you have had a Caesarean section, you must be at least eight (8) weeks postpartum and have specific GP clearance).</p>
       <p>2.2. <strong>Health Screening (PAR-Q):</strong> You must complete our digital Physical Activity Readiness Questionnaire (PAR-Q) prior to attending your first Session. If your health circumstances change at any point, it is your responsibility to inform the instructor immediately.</p>
       <p>2.3. <strong>Self-Monitoring:</strong> Flow Mama provides guided postnatal movement. However, you remain solely responsible for your own safety and wellbeing during the Session. You agree to listen to your body, move at your own pace, and stop any exercise that causes pain, dizziness, or discomfort.</p>
 

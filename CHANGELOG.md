@@ -44,7 +44,7 @@ This file records meaningful changes to the Flow Mama website and booking system
 - Corrected the Restore & Connect evening to 90 minutes: 70 of yin yoga and 20 to chat and chill.
 - Removed the unanswered "What happens if I miss a class?" question from the homepage FAQs.
 - Updated the Terms to say classes can be paid for through Stripe on the website or by bank transfer arranged with Amber.
-- Changed the homepage C-section guidance to match the Terms: waiting 10 to 12 weeks and getting GP clearance is strongly advised.
+- Set the C-section guidance to eight weeks with GP clearance on both the homepage and the Terms, which previously advised 10 to 12 weeks.
 - Removed homepage claims that were not accurate or not confirmed: which class is busier, priority places for pack bookers, and how classes are adapted after a C-section. The two Monday classes now simply list their times.
 - Removed the line about which weeks classes run and how to book from the Classes section; the booking page lists the actual dates and the pricing section covers packs and drop-ins.
 - Reworked the Classes section so it explains what a class actually is. The two panels are now the two halves of the ninety minutes, movement and then coffee and chat, and the choice between the two Monday times sits below them as a separate, smaller decision.
