@@ -30,7 +30,7 @@
   <!-- Gabarito: headings and buttons. Hanken Grotesk: body and labels. Newsreader italic: short accent phrases. -->
   <link href="https://fonts.googleapis.com/css2?family=Gabarito:wght@400..900&family=Hanken+Grotesk:wght@300;400;500;600;700;800&family=Newsreader:ital,opsz,wght@1,6..72,300..400&display=swap" rel="stylesheet" />
 
-  <link rel="stylesheet" href="/styles.css?v=reskin-1" />
+  <link rel="stylesheet" href="/styles.css?v=reskin-2" />
 
   <!-- Vercel Analytics -->
   <script defer src="/_vercel/insights/script.js"></script>
@@ -43,7 +43,15 @@
 <a href="#top" class="brand" aria-label="Flow Mama, home" style="flex:0 0 auto;display:block;text-decoration:none"><img class="logo-ink" src="/brand/flowmama-horizontal-coral.svg" alt="Flow Mama Northfields" width="1795" height="309" style="width:124px;height:auto"><img class="logo-cream" src="/brand/flowmama-horizontal-cream-light.svg" alt="Flow Mama Northfields" width="1795" height="309" style="width:124px;height:auto"></a>
 <nav class="nav navdesk" aria-label="Main" style="display:flex;flex-wrap:wrap;align-items:center;gap:clamp(14px,1.9vw,28px);margin-left:auto">
 <a href="#about">About</a>
-<a href="#classes">Classes</a>
+<div class="navdrop">
+<button type="button" id="navdropbtn" aria-expanded="false" aria-controls="navdroplist">Classes &amp; more<svg viewBox="0 0 12 12" width="11" height="11" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 4.5L6 8l3.5-3.5"/></svg></button>
+<div class="navdroplist" id="navdroplist">
+<a href="#classes">Mother &amp; baby classes</a>
+<a href="/personal-training">Personal training</a>
+<a href="/restore-and-connect">Restore &amp; Connect</a>
+<a href="/gift-vouchers">Gift vouchers</a>
+</div>
+</div>
 <a href="#amber">Meet Amber</a>
 <a href="#words">Reviews</a>
 <a href="#pricing">Pricing</a>
@@ -66,6 +74,11 @@
 <a href="#words" data-close-menu>Reviews</a>
 <a href="#pricing" data-close-menu>Pricing</a>
 <a href="#faq" data-close-menu>FAQs</a>
+<div class="sheetmore">
+<a href="/personal-training" data-close-menu>Personal training</a>
+<a href="/restore-and-connect" data-close-menu>Restore &amp; Connect</a>
+<a href="/gift-vouchers" data-close-menu>Gift vouchers</a>
+</div>
 </nav>
 <div class="foot">
 <a href="/book" class="btn btn-coral" data-close-menu style="text-align:center">Book a class</a>
@@ -416,8 +429,9 @@
 <div class="ftlist">
 <a href="#pricing">Pricing</a>
 <a href="/book">Book a class</a>
-<a href="/gift-vouchers">Gift vouchers</a>
+<a href="/personal-training">Personal training</a>
 <a href="/restore-and-connect">Restore &amp; Connect</a>
+<a href="/gift-vouchers">Gift vouchers</a>
 </div>
 </div>
 
@@ -439,6 +453,6 @@
 </div>
 </div>
 </footer>
-  <script src="/script.js?v=reskin-1" defer></script>
+  <script src="/script.js?v=reskin-2" defer></script>
 </body>
 </html>

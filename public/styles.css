@@ -22,6 +22,20 @@ a{color:#2b2a25}
 .nav a:hover::after{transform:scaleX(1)}
 .nav a:focus-visible{outline:2px solid #c75c48;outline-offset:4px;border-radius:3px}
 
+/* "Classes & more" dropdown */
+.navdrop{position:relative}
+.navdrop>button{display:inline-flex;align-items:center;gap:6px;background:none;border:0;padding:6px 0;font:inherit;font-size:14px;font-weight:600;color:#2b2a25;cursor:pointer;transition:color .16s ease}
+.navdrop>button:hover,.navdrop.open>button{color:#c75c48}
+.navdrop>button:focus-visible{outline:2px solid #c75c48;outline-offset:4px;border-radius:3px}
+.navdrop svg{transition:transform .2s ease}
+.navdrop.open svg{transform:rotate(180deg)}
+.navdroplist{position:absolute;top:calc(100% + 14px);left:-18px;min-width:232px;padding:8px;background:#ffffff;border:1px solid #e8e2d7;border-radius:16px;box-shadow:0 16px 36px rgba(43,42,37,.12);visibility:hidden;opacity:0;transform:translateY(-6px);transition:opacity .18s ease,transform .18s ease,visibility .18s ease}
+.navdrop.open .navdroplist{visibility:visible;opacity:1;transform:none}
+.nav .navdroplist a{display:block;padding:11px 12px;border-radius:10px;font-size:15px;white-space:nowrap}
+.nav .navdroplist a::after{content:none}
+.nav .navdroplist a:hover{background:#f8efe0}
+.nav .navdroplist a:focus-visible{outline-offset:-2px;border-radius:10px}
+
 /* cards that lift */
 .lift{transition:transform .2s ease,box-shadow .2s ease}
 .lift:hover{transform:translateY(-4px);box-shadow:0 16px 36px rgba(43,42,37,.12)}
@@ -85,7 +99,7 @@ details.faq .ans{padding-bottom:22px;font-size:16px;line-height:1.68;color:#5a55
 .mobbook{padding:0 19px;min-height:42px;font-size:13.5px;font-weight:700;align-items:center;justify-content:center}
 
 /* full-screen menu */
-.sheet{position:fixed;inset:0;z-index:70;background:#2b2a25;color:#fcf7ed;display:flex;flex-direction:column;padding:22px clamp(24px,7vw,48px) 36px;opacity:0;visibility:hidden;transition:opacity .34s ease,visibility .34s ease}
+.sheet{position:fixed;inset:0;z-index:70;background:#2b2a25;color:#fcf7ed;display:flex;flex-direction:column;padding:22px clamp(24px,7vw,48px) 36px;overflow-y:auto;opacity:0;visibility:hidden;transition:opacity .34s ease,visibility .34s ease}
 .sheet.open{opacity:1;visibility:visible}
 .sheet .top{display:flex;align-items:center;justify-content:space-between;min-height:44px}
 .sheet .x{width:44px;height:44px;display:inline-flex;align-items:center;justify-content:center;background:none;border:0;color:#fcf7ed;cursor:pointer;border-radius:50%;transition:background-color .2s ease}
@@ -100,6 +114,8 @@ details.faq .ans{padding-bottom:22px;font-size:16px;line-height:1.68;color:#5a55
 .sheet.open nav a:nth-child(4){transition-delay:.20s}
 .sheet.open nav a:nth-child(5){transition-delay:.25s}
 .sheet.open nav a:nth-child(6){transition-delay:.30s}
+.sheetmore{margin-top:16px;padding-top:14px;border-top:1px solid rgba(252,247,237,.18);display:flex;flex-direction:column}
+.sheet nav .sheetmore a{font-size:22px;letter-spacing:-0.01em;padding:7px 0;min-height:44px;display:flex;align-items:center;transition-delay:.34s}
 .sheet nav a:hover{color:#ed8a7b}
 .sheet nav a:focus-visible{outline:2px solid #ed8a7b;outline-offset:4px;border-radius:6px}
 .sheet .foot{display:flex;flex-direction:column;gap:16px;opacity:0;transition:opacity .4s ease .34s}
@@ -173,3 +189,12 @@ body.menu-open{overflow:hidden}
 
 /* Three reviews: three across, then straight to one column so none is left alone. */
 @media (max-width:760px){.g3.voices{grid-template-columns:minmax(0,1fr)}}
+
+/* short phones: tighten the menu so every link fits */
+@media (max-width:900px) and (max-height:800px){
+  .sheet{padding-bottom:22px}
+  .sheet nav a{font-size:28px;padding:5px 0}
+  .sheet nav .sheetmore a{font-size:19px;padding:2px 0}
+  .sheetmore{margin-top:10px;padding-top:8px}
+  .sheet .foot{gap:10px;margin-top:12px}
+}

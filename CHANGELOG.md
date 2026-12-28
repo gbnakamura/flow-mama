@@ -25,6 +25,7 @@ This file records meaningful changes to the Flow Mama website and booking system
 
 ### Changed
 
+- Added Personal training, Restore & Connect and Gift vouchers to the homepage menu: under "Classes & more" on larger screens, and as their own links in the phone menu. Personal training is now in the footer too.
 - Reworded the film section so it invites people to watch rather than describing photographs.
 - Removed the line under the film saying how long it runs.
 - Made the "45 minutes of movement" line a little larger and less faint, on both the desktop strip and the scrolling version on phones.

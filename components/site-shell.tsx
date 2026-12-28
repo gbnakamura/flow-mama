@@ -41,8 +41,9 @@ export function SiteShell({ label, children }: SiteShellProps) {
               <p className="site-footer-head">Book</p>
               <a href="/#pricing">Pricing</a>
               <a href="/book">Book a class</a>
-              <a href="/gift-vouchers">Gift vouchers</a>
+              <a href="/personal-training">Personal training</a>
               <a href="/restore-and-connect">Restore &amp; Connect</a>
+              <a href="/gift-vouchers">Gift vouchers</a>
             </nav>
             <div>
               <p className="site-footer-head">Find us</p>

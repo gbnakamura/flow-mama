@@ -37,6 +37,26 @@
     if (e.key === 'Escape') setMenu(false);
   });
 
+  /* --- "Classes & more" dropdown --- */
+  var drop = document.querySelector('.navdrop');
+  var dropBtn = document.getElementById('navdropbtn');
+  if (drop && dropBtn) {
+    var setDrop = function (open) {
+      drop.classList.toggle('open', open);
+      dropBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    };
+    dropBtn.addEventListener('click', function () { setDrop(!drop.classList.contains('open')); });
+    document.addEventListener('click', function (e) {
+      if (!drop.contains(e.target) || e.target.closest('.navdroplist a')) setDrop(false);
+    });
+    drop.addEventListener('focusout', function (e) {
+      if (e.relatedTarget && !drop.contains(e.relatedTarget)) setDrop(false);
+    });
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && drop.classList.contains('open')) { setDrop(false); dropBtn.focus(); }
+    });
+  }
+
   /* --- promo film: reveal controls and play on click --- */
   var promo = document.getElementById('promo');
   var promoPlay = document.getElementById('promoplay');
