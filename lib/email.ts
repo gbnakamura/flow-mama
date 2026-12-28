@@ -108,20 +108,20 @@ export async function sendBookingConfirmation(orderId: string) {
   const mapsUrl = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(location)}`;
   const sessionRows = sessions.map((session) => `
     <tr>
-      <td style="padding:12px 0;border-top:1px solid #EAD9BE;font-family:Arial,Helvetica,sans-serif;font-size:14px;color:#3A2E22;" width="60%">
+      <td style="padding:12px 0;border-top:1px solid #E8E2D7;font-family:'Hanken Grotesk',Arial,Helvetica,sans-serif;font-size:14px;color:#2B2A25;" width="60%">
         <strong>${escapeHtml(session.dayLabel)} ${escapeHtml(session.date)}</strong><br>
-        <span style="color:#7A6C5B;font-size:13px;">${escapeHtml(session.className)}</span>
+        <span style="color:#6A6459;font-size:13px;">${escapeHtml(session.className)}</span>
       </td>
-      <td align="right" style="padding:12px 0;border-top:1px solid #EAD9BE;font-family:Arial,Helvetica,sans-serif;font-size:14px;color:#7A6C5B;" width="40%">
+      <td align="right" style="padding:12px 0;border-top:1px solid #E8E2D7;font-family:'Hanken Grotesk',Arial,Helvetica,sans-serif;font-size:14px;color:#6A6459;" width="40%">
         ${escapeHtml(session.time)}
       </td>
     </tr>
   `).join("");
   const babyWelcome = babyName
-    ? `I am very much looking forward to meeting you and ${escapeHtml(babyName)} for our new term.`
-    : "I am very much looking forward to meeting you both for our new term.";
+    ? `I am very much looking forward to meeting you and ${escapeHtml(babyName)}.`
+    : "I am very much looking forward to meeting you both.";
   const plainTextSessions = sessions
-    .map((session) => `${session.fullDate} — ${session.className}, ${session.time}`)
+    .map((session) => `${session.fullDate}: ${session.className}, ${session.time}`)
     .join("\n");
   const resend = new Resend(apiKey);
   const { error } = await resend.emails.send({
@@ -131,7 +131,7 @@ export async function sendBookingConfirmation(orderId: string) {
     subject: "Your Flow Mama classes are confirmed",
     text: `Hi ${firstName},
 
-Thank you so much for completing your booking. ${babyName ? `I am very much looking forward to meeting you and ${babyName} for our new term.` : "I am very much looking forward to meeting you both for our new term."}
+Thank you so much for completing your booking. ${babyName ? `I am very much looking forward to meeting you and ${babyName}.` : "I am very much looking forward to meeting you both."}
 
 YOUR SESSIONS
 ${plainTextSessions}
@@ -172,7 +172,7 @@ Questions about your booking? Reply to this email or message @flowmamanorthfield
         <meta name="viewport" content="width=device-width, initial-scale=1">
         <meta http-equiv="X-UA-Compatible" content="IE=edge">
         <title>Your Flow Mama booking is confirmed</title>
-        <!--[if mso]><style>table{border-collapse:collapse}.fallback-font{font-family:Georgia,'Times New Roman',serif!important}</style><![endif]-->
+        <!--[if mso]><style>table{border-collapse:collapse}.fallback-font{font-family:'Hanken Grotesk',Arial,Helvetica,sans-serif!important}</style><![endif]-->
         <style>
           body,table,td{-webkit-text-size-adjust:100%;-ms-text-size-adjust:100%}
           img{border:0;line-height:100%;outline:none;text-decoration:none}
@@ -182,25 +182,25 @@ Questions about your booking? Reply to this email or message @flowmamanorthfield
         </style>
       </head>
       <body style="margin:0;padding:0;background-color:#F8EFE0;">
-        <div style="display:none;max-height:0;overflow:hidden;opacity:0;mso-hide:all;">Your sessions are booked and paid for — everything you need for your first class is inside.</div>
+        <div style="display:none;max-height:0;overflow:hidden;opacity:0;mso-hide:all;">Your sessions are booked and paid for. Everything you need for your first class is inside.</div>
         <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#F8EFE0;">
           <tr><td align="center" style="padding:32px 16px;">
-            <table role="presentation" class="email-container" width="600" cellpadding="0" cellspacing="0" border="0" style="width:600px;max-width:600px;background-color:#FFFDF8;border-radius:16px;overflow:hidden;">
+            <table role="presentation" class="email-container" width="600" cellpadding="0" cellspacing="0" border="0" style="width:600px;max-width:600px;background-color:#FFFFFF;border-radius:16px;overflow:hidden;">
               <tr><td align="center" style="padding:32px 32px 20px;">
-                <img src="https://www.flowmamanorthfields.com/images/logo.svg" width="160" height="51" alt="Flow Mama" style="display:block;width:160px;height:51px;margin:0 auto;border:0;outline:none;text-decoration:none;">
-                <div style="font-family:Arial,Helvetica,sans-serif;font-size:12px;color:#7A6C5B;margin-top:4px;">Northfields Community Centre &middot; W13</div>
+                <img src="https://www.flowmamanorthfields.com/brand/flowmama-email-logo.png" width="170" height="29" alt="Flow Mama" style="display:block;width:170px;height:29px;margin:0 auto;border:0;outline:none;text-decoration:none;">
+                <div style="font-family:'Hanken Grotesk',Arial,Helvetica,sans-serif;font-size:12px;color:#6A6459;margin-top:14px;">Northfields Community Centre &middot; W13</div>
               </td></tr>
-              <tr><td align="center" style="padding:0 32px 8px;"><table role="presentation" cellpadding="0" cellspacing="0" border="0"><tr><td style="background-color:#EAF0E6;color:#5F7A58;font-family:Arial,Helvetica,sans-serif;font-size:12px;font-weight:bold;padding:7px 16px;border-radius:999px;">&#10003; Booking confirmed</td></tr></table></td></tr>
-              <tr><td class="px-fluid" style="padding:20px 40px 0;font-family:Georgia,'Times New Roman',serif;color:#3A2E22;">
+              <tr><td align="center" style="padding:0 32px 8px;"><table role="presentation" cellpadding="0" cellspacing="0" border="0"><tr><td style="background-color:#FBDDD5;color:#8A4034;font-family:'Hanken Grotesk',Arial,Helvetica,sans-serif;font-size:12px;font-weight:bold;padding:7px 16px;border-radius:999px;">&#10003; Booking confirmed</td></tr></table></td></tr>
+              <tr><td class="px-fluid" style="padding:20px 40px 0;font-family:'Hanken Grotesk',Arial,Helvetica,sans-serif;color:#2B2A25;">
                 <p style="margin:0 0 16px;font-size:16px;line-height:1.6;">Hi ${escapeHtml(firstName)},</p>
                 <p style="margin:0 0 16px;font-size:16px;line-height:1.6;">Thank you so much for completing your booking. ${babyWelcome}</p>
                 <p style="margin:0 0 16px;font-size:16px;line-height:1.6;">Whether you are joining us to gently rebuild your overall strength and wellbeing, or just to drink a hot coffee while someone else smiles at your baby, you are exactly where you need to be.</p>
                 <p style="margin:0 0 4px;font-size:16px;line-height:1.6;font-weight:bold;">Here is everything you need to know ahead of your first session:</p>
               </td></tr>
-              <tr><td class="px-fluid" style="padding:12px 40px 4px;"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#F8EFE0;border-radius:12px;"><tr><td style="padding:20px 22px;font-family:Arial,Helvetica,sans-serif;color:#3A2E22;">
-                <div style="font-size:11px;font-weight:bold;letter-spacing:.06em;text-transform:uppercase;color:#7A6C5B;margin-bottom:8px;">📍 The Venue</div>
-                <div style="font-size:14.5px;line-height:1.6;"><strong>${escapeHtml(venueName)}.</strong> <a href="${escapeHtml(mapsUrl)}" style="color:#E2734A;text-decoration:none;">Open in Google Maps</a><br>There is a covered buggy park outside to park your buggy safely. Limited parking spaces are also available outside the community centre.<br><br>On entering the building, go through the first door on the left and make your way through the kitchen area to the door at the end. Once through this door, walk down the corridor and you will find Room 2.</div>
-                <div style="border-top:1px solid #EAD9BE;margin-top:18px;padding-top:18px;">
+              <tr><td class="px-fluid" style="padding:12px 40px 4px;"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#F8EFE0;border-radius:12px;"><tr><td style="padding:20px 22px;font-family:'Hanken Grotesk',Arial,Helvetica,sans-serif;color:#2B2A25;">
+                <div style="font-size:11px;font-weight:bold;letter-spacing:.06em;text-transform:uppercase;color:#6A6459;margin-bottom:8px;">📍 The Venue</div>
+                <div style="font-size:14.5px;line-height:1.6;"><strong>${escapeHtml(venueName)}.</strong> <a href="${escapeHtml(mapsUrl)}" style="color:#C75C48;text-decoration:none;">Open in Google Maps</a><br>There is a covered buggy park outside to park your buggy safely. Limited parking spaces are also available outside the community centre.<br><br>On entering the building, go through the first door on the left and make your way through the kitchen area to the door at the end. Once through this door, walk down the corridor and you will find Room 2.</div>
+                <div style="border-top:1px solid #E8E2D7;margin-top:18px;padding-top:18px;">
                   <div style="font-size:14.5px;font-weight:bold;line-height:1.5;margin-bottom:8px;">🎒 What to bring:</div>
                   <ul style="margin:0;padding-left:20px;font-size:14.5px;line-height:1.6;">
                     <li style="margin-bottom:5px;">A water bottle for yourself.</li>
@@ -209,28 +209,28 @@ Questions about your booking? Reply to this email or message @flowmamanorthfield
                   </ul>
                   <div style="font-size:14.5px;line-height:1.6;margin-top:12px;"><strong>Note:</strong> I provide all the yoga mats and props, so no need to lug yours around!</div>
                 </div>
-                <div style="border-top:1px solid #EAD9BE;margin-top:18px;padding-top:18px;">
+                <div style="border-top:1px solid #E8E2D7;margin-top:18px;padding-top:18px;">
                   <div style="font-size:14.5px;font-weight:bold;line-height:1.5;margin-bottom:8px;">📋 IMPORTANT: Your Health Screening Form</div>
-                  <div style="font-size:14.5px;line-height:1.6;">Because my number one priority is your safe postnatal recovery, my insurance requires every mama to fill out a quick <a href="https://docs.google.com/forms/d/e/1FAIpQLSfJZ7qgqo3uk3QVpmZK7oEdepXRIHfJ3tBSi8Hv9vbqOZzdQw/viewform?pli=1" style="color:#E2734A;font-weight:bold;text-decoration:underline;">health questionnaire</a> before stepping onto the mat. Please fill this out before our first session so I can tailor the movements to support you perfectly.</div>
+                  <div style="font-size:14.5px;line-height:1.6;">Because my number one priority is your safe postnatal recovery, my insurance requires every mama to fill out a quick <a href="https://docs.google.com/forms/d/e/1FAIpQLSfJZ7qgqo3uk3QVpmZK7oEdepXRIHfJ3tBSi8Hv9vbqOZzdQw/viewform?pli=1" style="color:#C75C48;font-weight:bold;text-decoration:underline;">health questionnaire</a> before stepping onto the mat. Please fill this out before our first session so I can tailor the movements to support you perfectly.</div>
                 </div>
               </td></tr></table></td></tr>
               <tr><td class="px-fluid" style="padding:28px 40px 0;">
-                <div style="font-family:Georgia,'Times New Roman',serif;font-weight:bold;font-size:16px;color:#3A2E22;margin-bottom:4px;">Your sessions this term</div>
-                <div style="font-family:Arial,Helvetica,sans-serif;font-size:13px;color:#7A6C5B;margin-bottom:14px;">${classCount} ${classCount === 1 ? "class" : "classes"}${termEndDate ? ` &middot; through ${escapeHtml(termEndDate)}` : ""}</div>
+                <div style="font-family:'Hanken Grotesk',Arial,Helvetica,sans-serif;font-weight:bold;font-size:16px;color:#2B2A25;margin-bottom:4px;">Your sessions</div>
+                <div style="font-family:'Hanken Grotesk',Arial,Helvetica,sans-serif;font-size:13px;color:#6A6459;margin-bottom:14px;">${classCount} ${classCount === 1 ? "class" : "classes"}${termEndDate ? ` &middot; through ${escapeHtml(termEndDate)}` : ""}</div>
                 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">${sessionRows}</table>
               </td></tr>
-              <tr><td class="px-fluid" style="padding:20px 40px 0;"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="border-top:2px solid #3A2E22;">
-                <tr><td style="padding:14px 0 4px;font-family:Arial,Helvetica,sans-serif;font-size:13px;color:#7A6C5B;">${classCount} ${classCount === 1 ? "class" : "classes"} &times; ${escapeHtml(pricePerClass)}</td><td align="right" style="padding:14px 0 4px;font-family:Arial,Helvetica,sans-serif;font-size:13px;color:#7A6C5B;">${escapeHtml(total)}</td></tr>
-                <tr><td style="padding:2px 0 16px;font-family:Georgia,'Times New Roman',serif;font-size:17px;font-weight:bold;color:#3A2E22;">Total paid</td><td align="right" style="padding:2px 0 16px;font-family:Georgia,'Times New Roman',serif;font-size:17px;font-weight:bold;color:#3A2E22;">${escapeHtml(total)}</td></tr>
+              <tr><td class="px-fluid" style="padding:20px 40px 0;"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="border-top:2px solid #2B2A25;">
+                <tr><td style="padding:14px 0 4px;font-family:'Hanken Grotesk',Arial,Helvetica,sans-serif;font-size:13px;color:#6A6459;">${classCount} ${classCount === 1 ? "class" : "classes"} &times; ${escapeHtml(pricePerClass)}</td><td align="right" style="padding:14px 0 4px;font-family:'Hanken Grotesk',Arial,Helvetica,sans-serif;font-size:13px;color:#6A6459;">${escapeHtml(total)}</td></tr>
+                <tr><td style="padding:2px 0 16px;font-family:'Hanken Grotesk',Arial,Helvetica,sans-serif;font-size:17px;font-weight:bold;color:#2B2A25;">Total paid</td><td align="right" style="padding:2px 0 16px;font-family:'Hanken Grotesk',Arial,Helvetica,sans-serif;font-size:17px;font-weight:bold;color:#2B2A25;">${escapeHtml(total)}</td></tr>
               </table></td></tr>
-              <tr><td class="px-fluid" style="padding:8px 40px 28px;font-family:Georgia,'Times New Roman',serif;color:#3A2E22;">
+              <tr><td class="px-fluid" style="padding:8px 40px 28px;font-family:'Hanken Grotesk',Arial,Helvetica,sans-serif;color:#2B2A25;">
                 <p style="margin:0 0 14px;font-size:15px;line-height:1.6;">If you have any questions at all, just hit reply. Otherwise, I will see you on the mat!</p>
                 <p style="margin:0 0 14px;font-size:15px;line-height:1.6;">If you would like me to add you to the Flow Mama WhatsApp group where we share info on upcoming social events and general mum chat, please let me know.</p>
                 <p style="margin:0;font-size:15px;line-height:1.6;">Warmly,<br><strong>Amber</strong></p>
               </td></tr>
-              <tr><td style="padding:22px 40px;background-color:#F8EFE0;font-family:Arial,Helvetica,sans-serif;">
-                <p style="margin:0 0 6px;font-size:12.5px;color:#7A6C5B;text-align:center;">Questions about your booking? Just reply to this email, or message us on Instagram <a href="https://instagram.com/flowmamanorthfields" style="color:#E2734A;text-decoration:none;">@flowmamanorthfields</a>.</p>
-                <p style="margin:0;font-size:11.5px;color:#A6987E;text-align:center;">Flow Mama Northfields &middot; Northfields Community Centre, W13 9SS</p>
+              <tr><td style="padding:22px 40px;background-color:#F8EFE0;font-family:'Hanken Grotesk',Arial,Helvetica,sans-serif;">
+                <p style="margin:0 0 6px;font-size:12.5px;color:#6A6459;text-align:center;">Questions about your booking? Just reply to this email, or message us on Instagram <a href="https://instagram.com/flowmamanorthfields" style="color:#C75C48;text-decoration:none;">@flowmamanorthfields</a>.</p>
+                <p style="margin:0;font-size:11.5px;color:#6A6459;text-align:center;">Flow Mama Northfields &middot; Northfields Community Centre, W13 9SS</p>
               </td></tr>
             </table>
           </td></tr>
@@ -253,15 +253,15 @@ export async function sendFlowMamaTestConfirmation(to: string) {
   ];
   const total = "£44.00";
   const pricePerClass = "£22.00";
-  const sessionRows = sessions.map((session) => `<tr><td style="padding:12px 0;border-top:1px solid #EAD9BE;font-family:Arial,Helvetica,sans-serif;font-size:14px;color:#3A2E22;" width="60%"><strong>${session.dayLabel} ${session.date}</strong><br><span style="color:#7A6C5B;font-size:13px;">${session.className}</span></td><td align="right" style="padding:12px 0;border-top:1px solid #EAD9BE;font-family:Arial,Helvetica,sans-serif;font-size:14px;color:#7A6C5B;" width="40%">${session.time}</td></tr>`).join("");
+  const sessionRows = sessions.map((session) => `<tr><td style="padding:12px 0;border-top:1px solid #E8E2D7;font-family:'Hanken Grotesk',Arial,Helvetica,sans-serif;font-size:14px;color:#2B2A25;" width="60%"><strong>${session.dayLabel} ${session.date}</strong><br><span style="color:#6A6459;font-size:13px;">${session.className}</span></td><td align="right" style="padding:12px 0;border-top:1px solid #E8E2D7;font-family:'Hanken Grotesk',Arial,Helvetica,sans-serif;font-size:14px;color:#6A6459;" width="40%">${session.time}</td></tr>`).join("");
 
   const { error } = await new Resend(apiKey).emails.send({
     from,
     to,
     replyTo: process.env.BOOKING_ALERT_EMAIL ?? "amber@flowmamanorthfields.com",
     subject: "[Test] Your Flow Mama classes are confirmed",
-    text: `Hi Guy,\n\nThis is a preview of the Flow Mama booking confirmation. I am very much looking forward to meeting you and Mia for our new term.\n\nYOUR SESSIONS\n${sessions.map((session) => `${session.fullDate} — ${session.className}, ${session.time}`).join("\n")}\n\n2 classes × ${pricePerClass}\nTotal paid: ${total}\n\nTHE VENUE\nRoom 2, Northfields Community Centre, W13 9SS\n\nWHAT TO BRING\n- A water bottle for yourself.\n- Your usual baby changing bag.\n- Optional: A familiar blanket or favourite toy.\n\nIMPORTANT: Complete the health screening form before your first session:\nhttps://docs.google.com/forms/d/e/1FAIpQLSfJZ7qgqo3uk3QVpmZK7oEdepXRIHfJ3tBSi8Hv9vbqOZzdQw/viewform?pli=1\n\nIf you have any questions at all, just hit reply. Otherwise, I will see you on the mat!\n\nWarmly,\nAmber`,
-    html: `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Flow Mama confirmation preview</title><style>body,table,td{-webkit-text-size-adjust:100%;-ms-text-size-adjust:100%}img{border:0;line-height:100%;outline:none;text-decoration:none}table{border-collapse:collapse!important}body{margin:0;padding:0;width:100%!important;background-color:#F8EFE0}@media screen and (max-width:600px){.email-container{width:100%!important}.px-fluid{padding-left:20px!important;padding-right:20px!important}}</style></head><body style="margin:0;padding:0;background-color:#F8EFE0;"><div style="display:none;max-height:0;overflow:hidden;opacity:0;mso-hide:all;">Test preview of the Flow Mama booking confirmation.</div><table role="presentation" width="100%" style="background-color:#F8EFE0;"><tr><td align="center" style="padding:32px 16px;"><table role="presentation" class="email-container" width="600" style="width:600px;max-width:600px;background-color:#FFFDF8;border-radius:16px;overflow:hidden;"><tr><td align="center" style="padding:32px 32px 20px;"><img src="https://www.flowmamanorthfields.com/images/logo.svg" width="160" height="51" alt="Flow Mama" style="display:block;width:160px;height:51px;margin:0 auto;"><div style="font-family:Arial,Helvetica,sans-serif;font-size:12px;color:#7A6C5B;margin-top:4px;">Northfields Community Centre &middot; W13</div></td></tr><tr><td align="center" style="padding:0 32px 8px;"><table role="presentation"><tr><td style="background-color:#EAF0E6;color:#5F7A58;font-family:Arial,Helvetica,sans-serif;font-size:12px;font-weight:bold;padding:7px 16px;border-radius:999px;">&#10003; Test booking confirmed</td></tr></table></td></tr><tr><td class="px-fluid" style="padding:20px 40px 0;font-family:Georgia,'Times New Roman',serif;color:#3A2E22;"><p style="margin:0 0 16px;font-size:16px;line-height:1.6;">Hi Guy,</p><p style="margin:0 0 16px;font-size:16px;line-height:1.6;">This is a preview of the Flow Mama booking confirmation. I am very much looking forward to meeting you and Mia for our new term.</p><p style="margin:0;font-size:16px;line-height:1.6;font-weight:bold;">Here is everything you need to know ahead of your first session:</p></td></tr><tr><td class="px-fluid" style="padding:20px 40px 4px;"><table role="presentation" width="100%" style="background-color:#F8EFE0;border-radius:12px;"><tr><td style="padding:20px 22px;font-family:Arial,Helvetica,sans-serif;color:#3A2E22;"><div style="font-size:11px;font-weight:bold;letter-spacing:.06em;text-transform:uppercase;color:#7A6C5B;margin-bottom:8px;">📍 The Venue</div><div style="font-size:14.5px;line-height:1.6;"><strong>Room 2, Northfields Community Centre, W13 9SS.</strong> <a href="https://www.google.com/maps/search/?api=1&amp;query=Northfields%20Community%20Centre%2C%20W13%209SS" style="color:#E2734A;text-decoration:none;">Open in Google Maps</a><br>There is a covered buggy park outside and limited parking spaces.</div><div style="border-top:1px solid #EAD9BE;margin-top:18px;padding-top:18px;"><div style="font-size:14.5px;font-weight:bold;margin-bottom:8px;">🎒 What to bring:</div><ul style="margin:0;padding-left:20px;font-size:14.5px;line-height:1.6;"><li>A water bottle for yourself.</li><li>Your usual baby changing bag.</li><li>Optional: a familiar blanket or favourite toy.</li></ul><div style="font-size:14.5px;line-height:1.6;margin-top:12px;"><strong>Note:</strong> Yoga mats and props are provided.</div></div><div style="border-top:1px solid #EAD9BE;margin-top:18px;padding-top:18px;"><div style="font-size:14.5px;font-weight:bold;margin-bottom:8px;">📋 IMPORTANT: Your Health Screening Form</div><div style="font-size:14.5px;line-height:1.6;">Please complete the <a href="https://docs.google.com/forms/d/e/1FAIpQLSfJZ7qgqo3uk3QVpmZK7oEdepXRIHfJ3tBSi8Hv9vbqOZzdQw/viewform?pli=1" style="color:#E2734A;font-weight:bold;text-decoration:underline;">health questionnaire</a> before your first session.</div></div></td></tr></table></td></tr><tr><td class="px-fluid" style="padding:28px 40px 0;"><div style="font-family:Georgia,'Times New Roman',serif;font-weight:bold;font-size:16px;color:#3A2E22;margin-bottom:4px;">Your sessions this term</div><div style="font-family:Arial,Helvetica,sans-serif;font-size:13px;color:#7A6C5B;margin-bottom:14px;">2 classes &middot; through 28 Sept</div><table role="presentation" width="100%">${sessionRows}</table></td></tr><tr><td class="px-fluid" style="padding:20px 40px 0;"><table role="presentation" width="100%" style="border-top:2px solid #3A2E22;"><tr><td style="padding:14px 0 4px;font-family:Arial,Helvetica,sans-serif;font-size:13px;color:#7A6C5B;">2 classes &times; ${pricePerClass}</td><td align="right" style="padding:14px 0 4px;font-family:Arial,Helvetica,sans-serif;font-size:13px;color:#7A6C5B;">${total}</td></tr><tr><td style="padding:2px 0 16px;font-family:Georgia,'Times New Roman',serif;font-size:17px;font-weight:bold;color:#3A2E22;">Total paid</td><td align="right" style="padding:2px 0 16px;font-family:Georgia,'Times New Roman',serif;font-size:17px;font-weight:bold;color:#3A2E22;">${total}</td></tr></table></td></tr><tr><td class="px-fluid" style="padding:8px 40px 28px;font-family:Georgia,'Times New Roman',serif;color:#3A2E22;"><p style="margin:0 0 14px;font-size:15px;line-height:1.6;">If you have any questions at all, just hit reply. Otherwise, I will see you on the mat!</p><p style="margin:0;font-size:15px;line-height:1.6;">Warmly,<br><strong>Amber</strong></p></td></tr></table></td></tr></table></body></html>`,
+    text: `Hi Guy,\n\nThis is a preview of the Flow Mama booking confirmation. I am very much looking forward to meeting you and Mia.\n\nYOUR SESSIONS\n${sessions.map((session) => `${session.fullDate}: ${session.className}, ${session.time}`).join("\n")}\n\n2 classes × ${pricePerClass}\nTotal paid: ${total}\n\nTHE VENUE\nRoom 2, Northfields Community Centre, W13 9SS\n\nWHAT TO BRING\n- A water bottle for yourself.\n- Your usual baby changing bag.\n- Optional: A familiar blanket or favourite toy.\n\nIMPORTANT: Complete the health screening form before your first session:\nhttps://docs.google.com/forms/d/e/1FAIpQLSfJZ7qgqo3uk3QVpmZK7oEdepXRIHfJ3tBSi8Hv9vbqOZzdQw/viewform?pli=1\n\nIf you have any questions at all, just hit reply. Otherwise, I will see you on the mat!\n\nWarmly,\nAmber`,
+    html: `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Flow Mama confirmation preview</title><style>body,table,td{-webkit-text-size-adjust:100%;-ms-text-size-adjust:100%}img{border:0;line-height:100%;outline:none;text-decoration:none}table{border-collapse:collapse!important}body{margin:0;padding:0;width:100%!important;background-color:#F8EFE0}@media screen and (max-width:600px){.email-container{width:100%!important}.px-fluid{padding-left:20px!important;padding-right:20px!important}}</style></head><body style="margin:0;padding:0;background-color:#F8EFE0;"><div style="display:none;max-height:0;overflow:hidden;opacity:0;mso-hide:all;">Test preview of the Flow Mama booking confirmation.</div><table role="presentation" width="100%" style="background-color:#F8EFE0;"><tr><td align="center" style="padding:32px 16px;"><table role="presentation" class="email-container" width="600" style="width:600px;max-width:600px;background-color:#FFFFFF;border-radius:16px;overflow:hidden;"><tr><td align="center" style="padding:32px 32px 20px;"><img src="https://www.flowmamanorthfields.com/brand/flowmama-email-logo.png" width="170" height="29" alt="Flow Mama" style="display:block;width:170px;height:29px;margin:0 auto;"><div style="font-family:'Hanken Grotesk',Arial,Helvetica,sans-serif;font-size:12px;color:#6A6459;margin-top:14px;">Northfields Community Centre &middot; W13</div></td></tr><tr><td align="center" style="padding:0 32px 8px;"><table role="presentation"><tr><td style="background-color:#FBDDD5;color:#8A4034;font-family:'Hanken Grotesk',Arial,Helvetica,sans-serif;font-size:12px;font-weight:bold;padding:7px 16px;border-radius:999px;">&#10003; Test booking confirmed</td></tr></table></td></tr><tr><td class="px-fluid" style="padding:20px 40px 0;font-family:'Hanken Grotesk',Arial,Helvetica,sans-serif;color:#2B2A25;"><p style="margin:0 0 16px;font-size:16px;line-height:1.6;">Hi Guy,</p><p style="margin:0 0 16px;font-size:16px;line-height:1.6;">This is a preview of the Flow Mama booking confirmation. I am very much looking forward to meeting you and Mia.</p><p style="margin:0;font-size:16px;line-height:1.6;font-weight:bold;">Here is everything you need to know ahead of your first session:</p></td></tr><tr><td class="px-fluid" style="padding:20px 40px 4px;"><table role="presentation" width="100%" style="background-color:#F8EFE0;border-radius:12px;"><tr><td style="padding:20px 22px;font-family:'Hanken Grotesk',Arial,Helvetica,sans-serif;color:#2B2A25;"><div style="font-size:11px;font-weight:bold;letter-spacing:.06em;text-transform:uppercase;color:#6A6459;margin-bottom:8px;">📍 The Venue</div><div style="font-size:14.5px;line-height:1.6;"><strong>Room 2, Northfields Community Centre, W13 9SS.</strong> <a href="https://www.google.com/maps/search/?api=1&amp;query=Northfields%20Community%20Centre%2C%20W13%209SS" style="color:#C75C48;text-decoration:none;">Open in Google Maps</a><br>There is a covered buggy park outside and limited parking spaces.</div><div style="border-top:1px solid #E8E2D7;margin-top:18px;padding-top:18px;"><div style="font-size:14.5px;font-weight:bold;margin-bottom:8px;">🎒 What to bring:</div><ul style="margin:0;padding-left:20px;font-size:14.5px;line-height:1.6;"><li>A water bottle for yourself.</li><li>Your usual baby changing bag.</li><li>Optional: a familiar blanket or favourite toy.</li></ul><div style="font-size:14.5px;line-height:1.6;margin-top:12px;"><strong>Note:</strong> Yoga mats and props are provided.</div></div><div style="border-top:1px solid #E8E2D7;margin-top:18px;padding-top:18px;"><div style="font-size:14.5px;font-weight:bold;margin-bottom:8px;">📋 IMPORTANT: Your Health Screening Form</div><div style="font-size:14.5px;line-height:1.6;">Please complete the <a href="https://docs.google.com/forms/d/e/1FAIpQLSfJZ7qgqo3uk3QVpmZK7oEdepXRIHfJ3tBSi8Hv9vbqOZzdQw/viewform?pli=1" style="color:#C75C48;font-weight:bold;text-decoration:underline;">health questionnaire</a> before your first session.</div></div></td></tr></table></td></tr><tr><td class="px-fluid" style="padding:28px 40px 0;"><div style="font-family:'Hanken Grotesk',Arial,Helvetica,sans-serif;font-weight:bold;font-size:16px;color:#2B2A25;margin-bottom:4px;">Your sessions</div><div style="font-family:'Hanken Grotesk',Arial,Helvetica,sans-serif;font-size:13px;color:#6A6459;margin-bottom:14px;">2 classes &middot; through 28 Sept</div><table role="presentation" width="100%">${sessionRows}</table></td></tr><tr><td class="px-fluid" style="padding:20px 40px 0;"><table role="presentation" width="100%" style="border-top:2px solid #2B2A25;"><tr><td style="padding:14px 0 4px;font-family:'Hanken Grotesk',Arial,Helvetica,sans-serif;font-size:13px;color:#6A6459;">2 classes &times; ${pricePerClass}</td><td align="right" style="padding:14px 0 4px;font-family:'Hanken Grotesk',Arial,Helvetica,sans-serif;font-size:13px;color:#6A6459;">${total}</td></tr><tr><td style="padding:2px 0 16px;font-family:'Hanken Grotesk',Arial,Helvetica,sans-serif;font-size:17px;font-weight:bold;color:#2B2A25;">Total paid</td><td align="right" style="padding:2px 0 16px;font-family:'Hanken Grotesk',Arial,Helvetica,sans-serif;font-size:17px;font-weight:bold;color:#2B2A25;">${total}</td></tr></table></td></tr><tr><td class="px-fluid" style="padding:8px 40px 28px;font-family:'Hanken Grotesk',Arial,Helvetica,sans-serif;color:#2B2A25;"><p style="margin:0 0 14px;font-size:15px;line-height:1.6;">If you have any questions at all, just hit reply. Otherwise, I will see you on the mat!</p><p style="margin:0;font-size:15px;line-height:1.6;">Warmly,<br><strong>Amber</strong></p></td></tr></table></td></tr></table></body></html>`,
   });
   if (error) throw new Error(`Resend rejected the Flow Mama preview: ${error.message}`);
 }
@@ -316,18 +316,18 @@ export async function sendPersonalTrainingConfirmation(orderId: string) {
   const firstName = customer.full_name.trim().split(/\s+/)[0] || customer.full_name;
   const total = moneyFormatter.format((order.total_pence ?? 0) / 100);
   const plainTextSessions = sessions
-    .map((session) => `${session.fullDate} — ${session.time} · ${session.label} · ${moneyFormatter.format(session.price)}`)
+    .map((session) => `${session.fullDate}: ${session.time} · ${session.label} · ${moneyFormatter.format(session.price)}`)
     .join("\n");
   const sessionRows = sessions.map((session) => `
     <tr>
-      <td style="padding:12px 0;border-top:1px solid #EAD9BE;font-family:Arial,Helvetica,sans-serif;font-size:14px;color:#3A2E22;" width="52%">
+      <td style="padding:12px 0;border-top:1px solid #E8E2D7;font-family:'Hanken Grotesk',Arial,Helvetica,sans-serif;font-size:14px;color:#2B2A25;" width="52%">
         <strong>${escapeHtml(session.dayLabel)} ${escapeHtml(session.date)}</strong><br>
-        <span style="color:#7A6C5B;font-size:13px;">${escapeHtml(session.label)}</span>
+        <span style="color:#6A6459;font-size:13px;">${escapeHtml(session.label)}</span>
       </td>
-      <td align="right" style="padding:12px 0;border-top:1px solid #EAD9BE;font-family:Arial,Helvetica,sans-serif;font-size:14px;color:#7A6C5B;" width="30%">
+      <td align="right" style="padding:12px 0;border-top:1px solid #E8E2D7;font-family:'Hanken Grotesk',Arial,Helvetica,sans-serif;font-size:14px;color:#6A6459;" width="30%">
         ${escapeHtml(session.time)}
       </td>
-      <td align="right" style="padding:12px 0;border-top:1px solid #EAD9BE;font-family:Arial,Helvetica,sans-serif;font-size:14px;font-weight:bold;color:#3A2E22;" width="18%">
+      <td align="right" style="padding:12px 0;border-top:1px solid #E8E2D7;font-family:'Hanken Grotesk',Arial,Helvetica,sans-serif;font-size:14px;font-weight:bold;color:#2B2A25;" width="18%">
         ${escapeHtml(moneyFormatter.format(session.price))}
       </td>
     </tr>
@@ -361,7 +361,7 @@ Questions about your booking? Just reply to this email.`,
         <meta name="viewport" content="width=device-width, initial-scale=1">
         <meta http-equiv="X-UA-Compatible" content="IE=edge">
         <title>Your personal training booking is confirmed</title>
-        <!--[if mso]><style>table{border-collapse:collapse}.fallback-font{font-family:Georgia,'Times New Roman',serif!important}</style><![endif]-->
+        <!--[if mso]><style>table{border-collapse:collapse}.fallback-font{font-family:'Hanken Grotesk',Arial,Helvetica,sans-serif!important}</style><![endif]-->
         <style>
           body,table,td{-webkit-text-size-adjust:100%;-ms-text-size-adjust:100%}
           img{border:0;line-height:100%;outline:none;text-decoration:none}
@@ -374,29 +374,29 @@ Questions about your booking? Just reply to this email.`,
         <div style="display:none;max-height:0;overflow:hidden;opacity:0;mso-hide:all;">Your personal training sessions are booked and paid for.</div>
         <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#F8EFE0;">
           <tr><td align="center" style="padding:32px 16px;">
-            <table role="presentation" class="email-container" width="600" cellpadding="0" cellspacing="0" border="0" style="width:600px;max-width:600px;background-color:#FFFDF8;border-radius:16px;overflow:hidden;">
+            <table role="presentation" class="email-container" width="600" cellpadding="0" cellspacing="0" border="0" style="width:600px;max-width:600px;background-color:#FFFFFF;border-radius:16px;overflow:hidden;">
               <tr><td align="center" style="padding:32px 32px 20px;">
-                <img src="https://www.flowmamanorthfields.com/images/logo.svg" width="160" height="51" alt="Flow Mama" style="display:block;width:160px;height:51px;margin:0 auto;border:0;outline:none;text-decoration:none;">
-                <div style="font-family:Arial,Helvetica,sans-serif;font-size:12px;color:#7A6C5B;margin-top:4px;">Personal Training &middot; Northfields</div>
+                <img src="https://www.flowmamanorthfields.com/brand/flowmama-email-logo.png" width="170" height="29" alt="Flow Mama" style="display:block;width:170px;height:29px;margin:0 auto;border:0;outline:none;text-decoration:none;">
+                <div style="font-family:'Hanken Grotesk',Arial,Helvetica,sans-serif;font-size:12px;color:#6A6459;margin-top:14px;">Personal Training &middot; Northfields</div>
               </td></tr>
-              <tr><td align="center" style="padding:0 32px 8px;"><table role="presentation" cellpadding="0" cellspacing="0" border="0"><tr><td style="background-color:#EAF0E6;color:#5F7A58;font-family:Arial,Helvetica,sans-serif;font-size:12px;font-weight:bold;padding:7px 16px;border-radius:999px;">&#10003; Booking confirmed</td></tr></table></td></tr>
-              <tr><td class="px-fluid" style="padding:20px 40px 0;font-family:Georgia,'Times New Roman',serif;color:#3A2E22;">
+              <tr><td align="center" style="padding:0 32px 8px;"><table role="presentation" cellpadding="0" cellspacing="0" border="0"><tr><td style="background-color:#FBDDD5;color:#8A4034;font-family:'Hanken Grotesk',Arial,Helvetica,sans-serif;font-size:12px;font-weight:bold;padding:7px 16px;border-radius:999px;">&#10003; Booking confirmed</td></tr></table></td></tr>
+              <tr><td class="px-fluid" style="padding:20px 40px 0;font-family:'Hanken Grotesk',Arial,Helvetica,sans-serif;color:#2B2A25;">
                 <p style="margin:0 0 16px;font-size:16px;line-height:1.6;">Hi ${escapeHtml(firstName)},</p>
                 <p style="margin:0;font-size:16px;line-height:1.6;">Your personal training booking is confirmed.</p>
               </td></tr>
               <tr><td class="px-fluid" style="padding:28px 40px 0;">
-                <div style="font-family:Georgia,'Times New Roman',serif;font-weight:bold;font-size:16px;color:#3A2E22;margin-bottom:4px;">Your sessions</div>
-                <div style="font-family:Arial,Helvetica,sans-serif;font-size:13px;color:#7A6C5B;margin-bottom:14px;">${sessions.length} ${sessions.length === 1 ? "session" : "sessions"}</div>
+                <div style="font-family:'Hanken Grotesk',Arial,Helvetica,sans-serif;font-weight:bold;font-size:16px;color:#2B2A25;margin-bottom:4px;">Your sessions</div>
+                <div style="font-family:'Hanken Grotesk',Arial,Helvetica,sans-serif;font-size:13px;color:#6A6459;margin-bottom:14px;">${sessions.length} ${sessions.length === 1 ? "session" : "sessions"}</div>
                 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">${sessionRows}</table>
               </td></tr>
-              <tr><td class="px-fluid" style="padding:20px 40px 0;"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="border-top:2px solid #3A2E22;">
-                <tr><td style="padding:14px 0 18px;font-family:Georgia,'Times New Roman',serif;font-size:17px;font-weight:bold;color:#3A2E22;">Total paid</td><td align="right" style="padding:14px 0 18px;font-family:Georgia,'Times New Roman',serif;font-size:17px;font-weight:bold;color:#3A2E22;">${escapeHtml(total)}</td></tr>
+              <tr><td class="px-fluid" style="padding:20px 40px 0;"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="border-top:2px solid #2B2A25;">
+                <tr><td style="padding:14px 0 18px;font-family:'Hanken Grotesk',Arial,Helvetica,sans-serif;font-size:17px;font-weight:bold;color:#2B2A25;">Total paid</td><td align="right" style="padding:14px 0 18px;font-family:'Hanken Grotesk',Arial,Helvetica,sans-serif;font-size:17px;font-weight:bold;color:#2B2A25;">${escapeHtml(total)}</td></tr>
               </table></td></tr>
-              <tr><td class="px-fluid" style="padding:8px 40px 28px;font-family:Georgia,'Times New Roman',serif;color:#3A2E22;">
+              <tr><td class="px-fluid" style="padding:8px 40px 28px;font-family:'Hanken Grotesk',Arial,Helvetica,sans-serif;color:#2B2A25;">
                 <p style="margin:0;font-size:15px;line-height:1.6;">Warmly,<br><strong>Amber</strong></p>
               </td></tr>
-              <tr><td style="padding:22px 40px;background-color:#F8EFE0;font-family:Arial,Helvetica,sans-serif;">
-                <p style="margin:0;font-size:12.5px;color:#7A6C5B;text-align:center;">Questions about your booking? Just reply to this email.</p>
+              <tr><td style="padding:22px 40px;background-color:#F8EFE0;font-family:'Hanken Grotesk',Arial,Helvetica,sans-serif;">
+                <p style="margin:0;font-size:12.5px;color:#6A6459;text-align:center;">Questions about your booking? Just reply to this email.</p>
               </td></tr>
             </table>
           </td></tr>
@@ -420,15 +420,15 @@ export async function sendPersonalTrainingTestConfirmation(to: string) {
   const total = moneyFormatter.format(sessions.reduce((sum, session) => sum + session.price, 0));
   const sessionRows = sessions.map((session) => `
     <tr>
-      <td style="padding:12px 0;border-top:1px solid #EAD9BE;font-family:Arial,Helvetica,sans-serif;font-size:14px;color:#3A2E22;" width="52%">
+      <td style="padding:12px 0;border-top:1px solid #E8E2D7;font-family:'Hanken Grotesk',Arial,Helvetica,sans-serif;font-size:14px;color:#2B2A25;" width="52%">
         <strong>${escapeHtml(session.dayLabel)} ${escapeHtml(session.date)}</strong><br>
-        <span style="color:#7A6C5B;font-size:13px;">${escapeHtml(session.label)}</span>
+        <span style="color:#6A6459;font-size:13px;">${escapeHtml(session.label)}</span>
       </td>
-      <td align="right" style="padding:12px 0;border-top:1px solid #EAD9BE;font-family:Arial,Helvetica,sans-serif;font-size:14px;color:#7A6C5B;" width="30%">${escapeHtml(session.time)}</td>
-      <td align="right" style="padding:12px 0;border-top:1px solid #EAD9BE;font-family:Arial,Helvetica,sans-serif;font-size:14px;font-weight:bold;color:#3A2E22;" width="18%">${escapeHtml(moneyFormatter.format(session.price))}</td>
+      <td align="right" style="padding:12px 0;border-top:1px solid #E8E2D7;font-family:'Hanken Grotesk',Arial,Helvetica,sans-serif;font-size:14px;color:#6A6459;" width="30%">${escapeHtml(session.time)}</td>
+      <td align="right" style="padding:12px 0;border-top:1px solid #E8E2D7;font-family:'Hanken Grotesk',Arial,Helvetica,sans-serif;font-size:14px;font-weight:bold;color:#2B2A25;" width="18%">${escapeHtml(moneyFormatter.format(session.price))}</td>
     </tr>
   `).join("");
-  const plainTextSessions = sessions.map((session) => `${session.fullDate} — ${session.time} · ${session.label} · ${moneyFormatter.format(session.price)}`).join("\n");
+  const plainTextSessions = sessions.map((session) => `${session.fullDate}: ${session.time} · ${session.label} · ${moneyFormatter.format(session.price)}`).join("\n");
 
   const { error } = await new Resend(apiKey).emails.send({
     from,
@@ -447,14 +447,14 @@ export async function sendPersonalTrainingTestConfirmation(to: string) {
       <body style="margin:0;padding:0;background-color:#F8EFE0;">
         <div style="display:none;max-height:0;overflow:hidden;opacity:0;mso-hide:all;">Test preview of the Personal Training booking confirmation.</div>
         <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#F8EFE0;"><tr><td align="center" style="padding:32px 16px;">
-          <table role="presentation" class="email-container" width="600" cellpadding="0" cellspacing="0" border="0" style="width:600px;max-width:600px;background-color:#FFFDF8;border-radius:16px;overflow:hidden;">
-            <tr><td align="center" style="padding:32px 32px 20px;"><img src="https://www.flowmamanorthfields.com/images/logo.svg" width="160" height="51" alt="Flow Mama" style="display:block;width:160px;height:51px;margin:0 auto;"><div style="font-family:Arial,Helvetica,sans-serif;font-size:12px;color:#7A6C5B;margin-top:4px;">Personal Training &middot; Northfields</div></td></tr>
-            <tr><td align="center" style="padding:0 32px 8px;"><table role="presentation"><tr><td style="background-color:#EAF0E6;color:#5F7A58;font-family:Arial,Helvetica,sans-serif;font-size:12px;font-weight:bold;padding:7px 16px;border-radius:999px;">&#10003; Test booking confirmed</td></tr></table></td></tr>
-            <tr><td class="px-fluid" style="padding:20px 40px 0;font-family:Georgia,'Times New Roman',serif;color:#3A2E22;"><p style="margin:0 0 16px;font-size:16px;line-height:1.6;">Hi Guy,</p><p style="margin:0;font-size:16px;line-height:1.6;">This is a preview of the Personal Training booking confirmation.</p></td></tr>
-            <tr><td class="px-fluid" style="padding:28px 40px 0;"><div style="font-family:Georgia,'Times New Roman',serif;font-weight:bold;font-size:16px;color:#3A2E22;margin-bottom:4px;">Your sessions</div><div style="font-family:Arial,Helvetica,sans-serif;font-size:13px;color:#7A6C5B;margin-bottom:14px;">${sessions.length} sessions</div><table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">${sessionRows}</table></td></tr>
-            <tr><td class="px-fluid" style="padding:20px 40px 0;"><table role="presentation" width="100%" style="border-top:2px solid #3A2E22;"><tr><td style="padding:14px 0 18px;font-family:Georgia,'Times New Roman',serif;font-size:17px;font-weight:bold;color:#3A2E22;">Total paid</td><td align="right" style="padding:14px 0 18px;font-family:Georgia,'Times New Roman',serif;font-size:17px;font-weight:bold;color:#3A2E22;">${escapeHtml(total)}</td></tr></table></td></tr>
-            <tr><td class="px-fluid" style="padding:8px 40px 28px;font-family:Georgia,'Times New Roman',serif;color:#3A2E22;"><p style="margin:0;font-size:15px;line-height:1.6;">Warmly,<br><strong>Amber</strong></p></td></tr>
-            <tr><td style="padding:22px 40px;background-color:#F8EFE0;font-family:Arial,Helvetica,sans-serif;"><p style="margin:0;font-size:12.5px;color:#7A6C5B;text-align:center;">Questions about your booking? Just reply to this email.</p></td></tr>
+          <table role="presentation" class="email-container" width="600" cellpadding="0" cellspacing="0" border="0" style="width:600px;max-width:600px;background-color:#FFFFFF;border-radius:16px;overflow:hidden;">
+            <tr><td align="center" style="padding:32px 32px 20px;"><img src="https://www.flowmamanorthfields.com/brand/flowmama-email-logo.png" width="170" height="29" alt="Flow Mama" style="display:block;width:170px;height:29px;margin:0 auto;"><div style="font-family:'Hanken Grotesk',Arial,Helvetica,sans-serif;font-size:12px;color:#6A6459;margin-top:14px;">Personal Training &middot; Northfields</div></td></tr>
+            <tr><td align="center" style="padding:0 32px 8px;"><table role="presentation"><tr><td style="background-color:#FBDDD5;color:#8A4034;font-family:'Hanken Grotesk',Arial,Helvetica,sans-serif;font-size:12px;font-weight:bold;padding:7px 16px;border-radius:999px;">&#10003; Test booking confirmed</td></tr></table></td></tr>
+            <tr><td class="px-fluid" style="padding:20px 40px 0;font-family:'Hanken Grotesk',Arial,Helvetica,sans-serif;color:#2B2A25;"><p style="margin:0 0 16px;font-size:16px;line-height:1.6;">Hi Guy,</p><p style="margin:0;font-size:16px;line-height:1.6;">This is a preview of the Personal Training booking confirmation.</p></td></tr>
+            <tr><td class="px-fluid" style="padding:28px 40px 0;"><div style="font-family:'Hanken Grotesk',Arial,Helvetica,sans-serif;font-weight:bold;font-size:16px;color:#2B2A25;margin-bottom:4px;">Your sessions</div><div style="font-family:'Hanken Grotesk',Arial,Helvetica,sans-serif;font-size:13px;color:#6A6459;margin-bottom:14px;">${sessions.length} sessions</div><table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">${sessionRows}</table></td></tr>
+            <tr><td class="px-fluid" style="padding:20px 40px 0;"><table role="presentation" width="100%" style="border-top:2px solid #2B2A25;"><tr><td style="padding:14px 0 18px;font-family:'Hanken Grotesk',Arial,Helvetica,sans-serif;font-size:17px;font-weight:bold;color:#2B2A25;">Total paid</td><td align="right" style="padding:14px 0 18px;font-family:'Hanken Grotesk',Arial,Helvetica,sans-serif;font-size:17px;font-weight:bold;color:#2B2A25;">${escapeHtml(total)}</td></tr></table></td></tr>
+            <tr><td class="px-fluid" style="padding:8px 40px 28px;font-family:'Hanken Grotesk',Arial,Helvetica,sans-serif;color:#2B2A25;"><p style="margin:0;font-size:15px;line-height:1.6;">Warmly,<br><strong>Amber</strong></p></td></tr>
+            <tr><td style="padding:22px 40px;background-color:#F8EFE0;font-family:'Hanken Grotesk',Arial,Helvetica,sans-serif;"><p style="margin:0;font-size:12.5px;color:#6A6459;text-align:center;">Questions about your booking? Just reply to this email.</p></td></tr>
           </table>
         </td></tr></table>
       </body></html>`,
@@ -490,7 +490,7 @@ export async function sendCapacityUnavailableNotice(orderId: string) {
     to: customer.email,
     replyTo: alertEmail,
     subject: "A Flow Mama class became unavailable",
-    html: `<div style="font-family:Arial,sans-serif;color:#2b2a25;line-height:1.55;max-width:620px;margin:auto"><h1>We’re sorry, ${safeName}</h1><p>One of your selected Flow Mama classes filled while you were completing payment, so none of the ${order.quantity} classes were booked and your card authorisation has been cancelled.</p><p>Please return to the booking page to choose from the remaining dates, or reply to this email and Amber will help.</p></div>`,
+    html: `<div style="font-family:Arial,sans-serif;color:#2b2a25;line-height:1.55;max-width:620px;margin:auto"><img src="https://www.flowmamanorthfields.com/brand/flowmama-email-logo.png" width="170" height="29" alt="Flow Mama" style="display:block;margin:24px 0;"><h1>We’re sorry, ${safeName}</h1><p>One of your selected Flow Mama classes filled while you were completing payment, so none of the ${order.quantity} classes were booked and your card authorisation has been cancelled.</p><p>Please return to the booking page to choose from the remaining dates, or reply to this email and Amber will help.</p></div>`,
   });
   const amberSend = resend.emails.send({
     from,

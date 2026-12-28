@@ -9,7 +9,7 @@ export default async function AdminLoginPage({ searchParams }: AdminLoginPagePro
   const message = await searchParams;
   return (
     <main className="admin-login-page">
-      <img src="/images/logo.svg" alt="Flow Mama" className="status-logo" />
+      <img src="/brand/flowmama-horizontal-coral.svg" alt="Flow Mama" className="status-logo" />
       <p className="booking-eyebrow">Private admin</p>
       <h1>Welcome back, Amber.</h1>
       <p>Sign in with your approved email address and password.</p>
