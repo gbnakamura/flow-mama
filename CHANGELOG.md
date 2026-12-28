@@ -18,6 +18,8 @@ This file records meaningful changes to the Flow Mama website and booking system
 
 ## Unreleased
 
+## 2026-12-28: New look for the whole site
+
 ### Added
 
 - Added the new Flow Mama wordmark in horizontal, stacked and profile versions, in every brand colour, ready to use across the website.
@@ -37,7 +39,8 @@ This file records meaningful changes to the Flow Mama website and booking system
 - Answered the practical questions: what to bring, buggy and car parking, the walk from the station, toddler ages, and crying babies.
 - Confirmed the Early Flow time on the homepage as 09:20 to 10:50.
 - Replaced the term and block wording with weekly classes and packs, and removed the out-of-date block dates.
-- Replaced the placeholder testimonials with three real ones. The portraits beside them are still stand-ins and must be replaced before going live.
+- Replaced the placeholder testimonials with three real ones, shown with initials until there are real photos.
+- Fixed the picture shown when the homepage link is shared.
 - Added a Restore & Connect section to the homepage, and put the confirmed date of Thursday 14 January on both it and the Restore & Connect page.
 - Rewrote the sentences that used long dashes so the writing reads less uniform.
 - Trimmed the footer: dropped the class day and times, which are already given in full further up, moved Instagram to its own icon, and removed the second Book a class button sitting just below the booking section.
