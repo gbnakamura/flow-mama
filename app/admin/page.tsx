@@ -42,7 +42,7 @@ export default async function AdminPage({ searchParams }: AdminPageProps) {
   return (
     <main className="admin-shell">
       <AdminHeader title="Bookings at a glance" programme={programme} />
-      {!configured && <p className="admin-demo-note">Preview data — connect Supabase to enable live bookings and secure sign-in.</p>}
+      {!configured && <p className="admin-demo-note">Preview data. Connect Supabase to enable live bookings and secure sign-in.</p>}
       {result === "session-deleted" && <p className="admin-success">Session deleted permanently.</p>}
       <div className="admin-programme-filter-bar"><AdminProgrammeFilter basePath="/admin" value={programme} /></div>
 

@@ -179,7 +179,7 @@ export default async function BookingsPage({ searchParams }: BookingsPageProps) 
   return (
     <main className="admin-shell">
       <AdminHeader title="Payments & bookings" eyebrow="Reservations" active="bookings" programme={programme} />
-      {admin.preview && <p className="admin-demo-note">Preview data — connect Supabase to see live bookings.</p>}
+      {admin.preview && <p className="admin-demo-note">Preview data. Connect Supabase to see live bookings.</p>}
       <div className="admin-programme-filter-bar"><AdminProgrammeFilter basePath="/admin/bookings" value={programme} /></div>
 
       <section className="admin-stats" aria-label="Payment summary">
@@ -208,7 +208,7 @@ export default async function BookingsPage({ searchParams }: BookingsPageProps) 
                 const programmeSlug = programmeRow?.slug ?? "flow-mama-autumn-2026";
                 const attendee = booking.booking_mode
                   ? booking.booking_mode === "one_to_one" ? "1:1" : "Group"
-                  : booking.baby_name ? `${booking.baby_name}, ${booking.baby_age_months} months` : "—";
+                  : booking.baby_name ? `${booking.baby_name}, ${booking.baby_age_months} months` : "-";
 
                 return (
                   <tr key={booking.id}>

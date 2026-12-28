@@ -98,7 +98,7 @@ export default async function AnalyticsPage({ searchParams }: AnalyticsPageProps
 
       <section className="admin-stats analytics-business-stats" aria-label="Booking summary">
         <article><ShoppingBag /><span>Paid bookings</span><strong>{bookings.toLocaleString("en-GB")}</strong></article>
-        <article><MousePointerClick /><span>Bookings per 100 visitors</span><strong>{analytics ? conversion.toFixed(1) : "—"}</strong></article>
+        <article><MousePointerClick /><span>Bookings per 100 visitors</span><strong>{analytics ? conversion.toFixed(1) : "-"}</strong></article>
       </section>
 
       {analytics && (

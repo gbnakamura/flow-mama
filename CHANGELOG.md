@@ -18,6 +18,13 @@ This file records meaningful changes to the Flow Mama website and booking system
 
 ## Unreleased
 
+## 2026-12-28: Admin tidy and Classes intro
+
+### Changed
+
+- Added a line under the Classes heading saying what is provided and who is welcome, replacing the small list at the bottom of the section.
+- Matched the admin area to the brand: coral buttons, brand colours on charts and messages, rounder cards and form boxes, and more space under the logo on phones. Nothing about how it works has changed.
+
 ## 2026-12-28: New brand on share images, icons and emails
 
 ### Added
