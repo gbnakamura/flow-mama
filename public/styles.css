@@ -170,3 +170,6 @@ body.menu-open{overflow:hidden}
 .ftsocial{display:inline-flex;align-items:center;justify-content:center;width:40px;height:40px;margin-top:18px;border-radius:50%;border:1px solid rgba(252,247,237,.22);color:rgba(252,247,237,.78);transition:color .18s ease,border-color .18s ease,background-color .18s ease}
 .ftsocial:hover{color:#211f1b;background:#fcf7ed;border-color:#fcf7ed}
 .ftsocial:focus-visible{outline:3px solid #ed8a7b;outline-offset:3px}
+
+/* Three reviews: three across, then straight to one column so none is left alone. */
+@media (max-width:760px){.g3.voices{grid-template-columns:minmax(0,1fr)}}
