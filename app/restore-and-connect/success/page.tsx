@@ -25,7 +25,7 @@ export default async function RestoreConnectSuccessPage({ searchParams }: { sear
       <p className="booking-eyebrow">Restore &amp; Connect</p>
       <h1>{paid ? "Your evening is" : "Checking your"}<br /><em>{paid ? "booked." : "payment."}</em></h1>
       <p>{paid
-        ? `Your ${restoreConnectPrice} payment is confirmed. We look forward to welcoming you on Thursday 14 January, 7.30–9pm, in Room 2 at Northfields Community Centre.`
+        ? `Your ${restoreConnectPrice} payment is confirmed. We’ll see you on Thursday 14 January, 7.30–9pm, in the hall at Northfields Community Centre. When you arrive, please buzz the Hall button on the entry panel.`
         : "We couldn’t confirm a completed payment. If you completed checkout, please contact Amber before trying again."}</p>
       <a href="/restore-and-connect" className="status-button">Return to Restore &amp; Connect</a>
     </main></SiteShell>

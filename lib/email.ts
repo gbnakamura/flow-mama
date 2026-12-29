@@ -45,6 +45,33 @@ const moneyFormatter = new Intl.NumberFormat("en-GB", {
   minimumFractionDigits: 2,
 });
 
+export async function sendRestoreConnectConfirmation(bookingId: string, to: string) {
+  const apiKey = process.env.RESEND_API_KEY;
+  const from = process.env.RESEND_FROM_EMAIL;
+  if (!apiKey || !from) throw new Error("Resend is not configured for Restore & Connect confirmations.");
+
+  const { error } = await new Resend(apiKey).emails.send({
+    from,
+    to,
+    replyTo: "amber@flowmamanorthfields.com",
+    subject: "Your Restore & Connect place is confirmed",
+    text: [
+      "Hi,",
+      "Thanks for booking Restore & Connect. I’m looking forward to seeing you!",
+      "Thursday 14 January 2027, 7.30–9pm\nThe hall, Northfields Community Centre, W13 9SS",
+      "When you arrive, please buzz the Hall button on the entry panel.",
+      "Please arrive 5–10 minutes early (7.20–7.25pm) so you have time to set up your mat and props. We’ll start promptly at 7.30pm.",
+      "We’ll spend 70 minutes doing yin yoga by candlelight, followed by 20 minutes to unwind and chat. Warming snacks, unlimited herbal tea and a glass of red wine are included.",
+      "Please bring:\n- A yoga mat\n- A blanket and/or a large towel\n- A cushion or pillow",
+      "We’ll use the props to support you in the yin yoga postures so you can settle into them comfortably.",
+      "If you have any questions, just reply to this email.",
+      "See you on the mat,\nAmber\nFlow Mama",
+    ].join("\n\n"),
+  }, { idempotencyKey: `restore-connect-confirmation-${bookingId}` });
+
+  if (error) throw new Error(`Resend rejected the Restore & Connect confirmation: ${error.message}`);
+}
+
 export async function sendBookingConfirmation(orderId: string) {
   const apiKey = process.env.RESEND_API_KEY;
   const from = process.env.RESEND_FROM_EMAIL;

@@ -18,6 +18,10 @@ This file records meaningful changes to the Flow Mama website and booking system
 
 ## Unreleased
 
+### Added
+
+- Send an email after a Restore & Connect ticket is paid, with the event details and what to bring for yin yoga.
+
 ## 2026-12-29 — Restore & Connect place count
 
 ### Changed
