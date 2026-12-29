@@ -18,6 +18,12 @@ This file records meaningful changes to the Flow Mama website and booking system
 
 ## Unreleased
 
+## 2026-12-29 — Restore & Connect place count
+
+### Changed
+
+- Hid the Restore & Connect place count on the event page and homepage.
+
 ## 2026-12-28 — Restore & Connect ticket bookings
 
 ### Changed

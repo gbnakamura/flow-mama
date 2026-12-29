@@ -5,6 +5,8 @@ import { createSupabaseAdmin } from "@/lib/supabase/admin";
 
 export const dynamic = "force-dynamic";
 
+const eventCapacity = 14;
+
 type Attendee = {
   id: string;
   created_at: string;
@@ -101,7 +103,7 @@ export default async function RestoreConnectBookingsPage() {
       </section>
 
       <section className="admin-stats" aria-label="Restore & Connect booking summary">
-        <article><span>Places booked</span><strong>{bookingsUnavailable ? "Unavailable" : `${activeAttendeeCount} / ${restoreConnectEvent.capacity}`}</strong></article>
+        <article><span>Places booked</span><strong>{bookingsUnavailable ? "Unavailable" : `${activeAttendeeCount} / ${eventCapacity}`}</strong></article>
         <article><span>Places held in checkout</span><strong>{pendingReservations ?? "Unavailable"}</strong></article>
         <article><span>Payments after refunds</span><strong>{bookingsUnavailable ? "Unavailable" : `£${(paidTotal / 100).toFixed(2)}`}</strong></article>
       </section>
