@@ -1,6 +1,6 @@
 import { NextResponse } from "next/server";
 import type Stripe from "stripe";
-import { sendBookingConfirmation, sendCapacityUnavailableNotice, sendPersonalTrainingConfirmation } from "@/lib/email";
+import { sendBookingConfirmation, sendCapacityUnavailableNotice, sendPersonalTrainingConfirmation, sendRestoreConnectConfirmation } from "@/lib/email";
 import { restoreConnectEvent } from "@/lib/restore-connect";
 import { getStripe } from "@/lib/stripe";
 import { createSupabaseAdmin } from "@/lib/supabase/admin";
@@ -216,20 +216,26 @@ async function fulfilRestoreConnectBooking(session: Stripe.Checkout.Session) {
     .eq("event_slug", restoreConnectEvent.slug)
     .single();
   if (lookupError || !booking) throw new Error("Restore & Connect reservation was not found.");
-  if (booking.status !== "checkout_pending") return;
+  if (booking.status !== "checkout_pending" && booking.status !== "paid") return;
   if (booking.stripe_checkout_session_id !== session.id) {
     throw new Error("Restore & Connect checkout does not match its reservation.");
   }
 
-  const { error } = await supabase.from("restore_connect_bookings").update({
-    full_name: fullName,
-    email,
-    phone,
-    total_pence: session.amount_total,
-    stripe_payment_intent_id: paymentIntentId,
-    status: "paid",
-  }).eq("id", bookingId).eq("status", "checkout_pending");
-  if (error) throw new Error("Unable to save Restore & Connect attendee details.");
+  if (booking.status === "checkout_pending") {
+    const { data: paidBooking, error } = await supabase.from("restore_connect_bookings").update({
+      full_name: fullName,
+      email,
+      phone,
+      total_pence: session.amount_total,
+      stripe_payment_intent_id: paymentIntentId,
+      status: "paid",
+    }).eq("id", bookingId).eq("status", "checkout_pending").select("id").maybeSingle();
+    if (error) throw new Error("Unable to save Restore & Connect attendee details.");
+    if (!paidBooking) return;
+  }
+
+  // Leave the booking paid if sending fails so Stripe can retry the email.
+  await sendRestoreConnectConfirmation(bookingId, email);
 }
 
 async function fulfilGiftVoucher(session: Stripe.Checkout.Session) {
