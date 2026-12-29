@@ -1,6 +1,6 @@
 import { RestoreConnectBookingButton } from "@/components/restore-connect-booking-button";
 import { SiteShell } from "@/components/site-shell";
-import { restoreConnectEvent, restoreConnectPrice } from "@/lib/restore-connect";
+import { restoreConnectPrice } from "@/lib/restore-connect";
 
 const reasons = [
   { title: "A slower pace", text: "Step out of the rush and give yourself permission to pause." },
@@ -54,7 +54,6 @@ export function StayAndPlayExperience({ checkoutCancelled }: { checkoutCancelled
               <div><dt>When</dt><dd>Thursday 14 January<small>7.30&ndash;9pm (90 minutes)</small></dd></div>
               <div><dt>Where</dt><dd>Northfields Community Centre<small>W13 9SS</small></dd></div>
               <div><dt>Price</dt><dd>{restoreConnectPrice}<small>Includes snacks, herbal teas and a glass of red wine</small></dd></div>
-              <div><dt>Places</dt><dd>Up to {restoreConnectEvent.capacity}</dd></div>
             </dl>
           </div>
           <div className="evening-booking-card">
